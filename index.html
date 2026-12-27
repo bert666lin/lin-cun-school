@@ -23,12 +23,12 @@ svg{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-
 .hud>*{pointer-events:auto}
 #veil{background:#181b1b;opacity:0;z-index:2}
 #boot{display:grid;place-items:center;background:#2a302c;font:20px var(--serif);letter-spacing:.2em;z-index:4}
-header{position:absolute;left:var(--edge);top:calc(env(safe-area-inset-top) + var(--edge) * .79);text-shadow:0 2px 15px #0d151b55;pointer-events:none!important}
+header{position:absolute;left:max(var(--edge),env(safe-area-inset-left));top:calc(env(safe-area-inset-top) + var(--edge) * .79);text-shadow:0 2px 15px #0d151b55;pointer-events:none!important}
 h1{font:bold clamp(32px,3.05vw,52px)/1.16 var(--serif);letter-spacing:.105em;display:flex;align-items:center}
 .seal{display:inline-flex;justify-content:center;align-items:center;font:bold 13px/1.04 var(--serif);border:1px solid #f5d8bd87;text-shadow:none;transform:rotate(-3deg);background:#a83625e8;border-radius:4px;letter-spacing:0;margin-left:8px;width:22px;height:36px;box-shadow:0 1px 7px #40262422}
 address{font:normal 13px/1.5 -apple-system,"PingFang SC",sans-serif;letter-spacing:.14em;display:flex;align-items:center;gap:6px;margin-top:9px;opacity:.97}
 address svg{width:14px;height:14px;stroke-width:1.9}
-.tools{display:flex;gap:10px;position:absolute;right:var(--edge);top:calc(env(safe-area-inset-top) + var(--edge)*.86)}
+.tools{display:flex;gap:10px;position:absolute;right:max(var(--edge),env(safe-area-inset-right));top:calc(env(safe-area-inset-top) + var(--edge)*.86)}
 .glass{background:#161e20a1;border:1px solid #ffffff39;box-shadow:0 4px 20px #14181713;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
 .round,.pill{height:43px;border-radius:40px}
 .round{width:43px}
@@ -39,10 +39,8 @@ address svg{width:14px;height:14px;stroke-width:1.9}
 #dock button svg{width:26px;height:26px;stroke-width:1.42}
 #dock button[aria-current=true]{background:var(--paper);color:#3b3427;box-shadow:0 1px 10px #10131223;font-weight:600}
 #dock i{margin:0 6px;height:31px;width:1px;background:#ffffff33}
-#tour,.footright{position:absolute;bottom:calc(env(safe-area-inset-bottom) + var(--foot) + 15px);height:48px;display:flex;align-items:center;gap:10px}
-#tour{left:var(--edge);padding:0 19px;letter-spacing:.07em;font-size:14px}
-#tour svg{height:19px;width:19px}
-.footright{right:var(--edge)}
+#tour{letter-spacing:.055em;margin-right:5px}
+#tour svg{height:17px;width:17px}
 #tip,#progress{position:absolute;bottom:calc(env(safe-area-inset-bottom) + var(--foot) + 97px);left:50%;transform:translateX(-50%);color:#fffefa;font-size:12.5px;display:flex;align-items:center;justify-content:center;gap:12px;letter-spacing:.045em;text-shadow:0 1px 5px #1119;transition:opacity .35s;white-space:nowrap}
 #tip{background:#13191782;padding:7px 15px;border-radius:50px;pointer-events:none}
 #tip span,#tip b{display:flex;align-items:center;gap:6px;font-weight:400}
@@ -51,9 +49,22 @@ address svg{width:14px;height:14px;stroke-width:1.9}
 kbd{font:500 11px -apple-system,sans-serif;border:1px solid #ffffff91;border-radius:4px;padding:1px 4px;letter-spacing:.08em}
 #progress{font-size:13px;background:#111b;padding:9px 17px;border-radius:30px}
 input[type=range]{width:min(30vw,260px);accent-color:var(--paper);cursor:pointer;height:5px}
-#stick{position:absolute;left:22px;bottom:calc(env(safe-area-inset-bottom) + var(--foot) + 154px);height:94px;width:94px;border-radius:50%;display:none;align-items:center;justify-content:center;background:#181e2036;touch-action:none}
-#stick i{display:block;width:40px;height:40px;border-radius:50%;border:1px solid #ffffffab;background:#ffffff56;box-shadow:0 1px 12px #1017172a}
-#stick svg{position:absolute;width:81px;height:81px;stroke-width:.65;opacity:.89}
+#controls{--size:120px;--jump:84px;--run:64px;--gutter:var(--edge);position:absolute;inset:0;bottom:calc(var(--foot) + env(safe-area-inset-bottom));pointer-events:none}
+#stick,#actions{position:absolute;bottom:0;touch-action:none;-webkit-touch-callout:none}
+#stick,#actions button{border-radius:50%;pointer-events:auto;border:1px solid #fffc;box-shadow:0 3px 16px #10202733,inset 0 0 0 4px #ffffff12;background:#141e2387;color:#fffdf6;text-shadow:0 1px 4px #151c20a8}
+#stick{display:grid;place-items:center;left:calc(var(--gutter) + env(safe-area-inset-left));width:var(--size);height:var(--size);cursor:move}
+#stick:before{content:"";width:60%;height:60%;border:1px solid #ffffff50;position:absolute;border-radius:50%}
+#stick svg{position:absolute;width:91%;height:91%;stroke-width:.55;fill:currentColor;opacity:.92}
+#stick i{display:block;width:40%;height:40%;border-radius:50%;border:1px solid #fffefa;background:linear-gradient(#fffcf3ee,#f5f1e6b8);box-shadow:0 2px 8px #14233342}
+#stick.active i{background:var(--paper)}
+#actions{display:flex;gap:14px;align-items:flex-end;right:calc(var(--gutter) + env(safe-area-inset-right))}
+#actions button{flex-direction:column;gap:2px;line-height:1.25;letter-spacing:.06em;font-size:12px;font-weight:600;touch-action:none}
+#actions svg{width:25px;height:25px;stroke-width:1.8}
+#actions #jump{width:var(--jump);height:var(--jump);margin-bottom:calc((var(--size) - var(--jump)) * .5);font-size:14px;border:2px solid #fff6dccc;background:#2b3134b8}
+#jump svg{width:31px;height:31px;stroke-width:2.1}
+#actions #run{width:var(--run);height:var(--run)}
+#actions #run[aria-pressed=true],#actions #jump.air,#actions button:active{background:var(--gold);border-color:#fff2d7;color:#3e3526;text-shadow:none;box-shadow:0 0 0 4px #ffe4b445}
+#jump.air svg{transform:translateY(-2px)}
 #clean{display:none;position:fixed;right:var(--edge);bottom:calc(var(--foot) + env(safe-area-inset-bottom));opacity:.48}
 .clear .hud,.clear .shade{opacity:0;visibility:hidden}
 .clear #clean{display:flex}
@@ -67,48 +78,65 @@ dt{font-weight:600}
 dd{color:#53524b}
 dialog p{border-top:1px solid #18161122;margin-top:21px;padding-top:16px;font-size:12px;line-height:1.85;color:#69665c}
 @media(hover:hover){
- .tools button:hover,.footright button:hover,#tour:hover,#clean:hover{background:#272b29de;color:white;opacity:1}
+ .tools button:hover,#tour:hover,#clean:hover{background:#272b29de;color:white;opacity:1}
  #dock button:hover:not([aria-current=true]){background:#ffffff22;color:#fff}
 }
 .mobile{display:none!important}
 @media(pointer:coarse),(any-pointer:coarse){
- #stick:not([hidden]){display:flex}
  .desktop{display:none!important}
  .mobile{display:flex!important}
 }
-@media(max-width:920px){
- #dock button{min-width:59px;padding-inline:7px}
- #tour{padding-inline:15px}
+@media(max-width:960px){
+ :root{--edge:18px;--foot:16px}
+ .tools{gap:7px}
+ #dock button{min-width:57px;padding-inline:6px}
+ #controls{--size:106px;--jump:74px;--run:58px}
+ #actions{gap:10px}
 }
-@media(max-width:820px){
- :root{--edge:17px;--foot:15px}
+@media(max-width:820px),(max-height:530px){
+ :root{--edge:16px;--foot:14px}
  h1{font-size:26px}.seal{font-size:10px;width:17px;height:27px;margin-left:4px}
  address{font-size:10px;margin-top:6px;gap:3px;letter-spacing:.1em}
- .tools{gap:5px}.round{width:37px;height:37px}.pill{padding:0 11px;height:37px;font-size:12px;gap:5px}
- .tools svg,.footright svg{width:17px;height:17px}
- #dock{max-width:95vw;width:min(95vw,439px);justify-content:space-between;gap:1px;padding:5px;border-radius:19px}
+ .tools{gap:6px}.round{width:38px;height:38px}.pill{padding:0 12px;height:38px;font-size:12px;gap:6px}
+ .tools svg{width:17px;height:17px}
+ #dock{width:min(94vw,418px);justify-content:space-between;gap:1px;padding:5px;border-radius:19px}
  #dock button{min-width:0;flex:1;padding:7px 0 5px;gap:3px;font-size:12px;border-radius:14px}
  #dock button svg{width:23px;height:23px}
  #dock i{margin:0 3px}
- #tour,.footright{bottom:calc(env(safe-area-inset-bottom) + var(--foot) + 78px);height:38px;gap:6px}
- #tour{font-size:12px;padding:0 12px}
- #tip,#progress{bottom:calc(env(safe-area-inset-bottom) + var(--foot) + 128px);font-size:11px;gap:7px}
- #stick{height:76px;width:76px;left:13px;bottom:calc(env(safe-area-inset-bottom) + var(--foot) + 185px)}
- #stick svg{width:69px;height:69px}
+ #tip,#progress{bottom:calc(env(safe-area-inset-bottom) + var(--foot) + 78px);font-size:11px;gap:9px}
+ #controls{--size:104px;--jump:74px;--run:56px;--gutter:clamp(20px,6vw,40px);bottom:calc(env(safe-area-inset-bottom) + var(--foot) + 117px)}
+ #actions #jump{font-size:13px}
+ #run svg{width:22px;height:22px}
+ #jump svg{width:28px;height:28px}
 }
-@media(max-width:420px){#tip{font-size:10px;padding:6px 10px}}
+@media(max-width:550px){
+ #tour{position:absolute;top:calc(100% + 10px);right:0;margin:0}
+}
+@media(max-width:355px){
+ :root{--edge:11px}
+ .tools{gap:4px}.round{width:35px;height:35px}
+ h1{font-size:23px}
+ #controls{--gutter:15px;--size:94px;--jump:68px;--run:52px}
+}
 @media(max-height:530px) and (orientation:landscape){
- :root{--foot:10px;--edge:14px}
- h1{font-size:25px}address{font-size:10px}.seal{font-size:10px;width:17px;height:27px}
- #dock{width:min(354px,calc(100vw - 224px));border-radius:14px;padding:4px}#dock button{min-width:0;flex:1;font-size:11px;padding:6px 5px;flex-direction:row;gap:4px;border-radius:11px}
- #dock button svg{width:16px;height:16px}
- @media(max-width:615px){#dock button svg{display:none}#dock button{padding-inline:0}}
- #tour,.footright{bottom:calc(env(safe-area-inset-bottom) + var(--foot));height:41px}
- #tour{font-size:11px;padding-inline:10px}
- #tip{display:none}#progress{bottom:65px}
- #stick{height:74px;width:74px;bottom:70px}
- #stick svg{width:61px;height:61px}
+ :root{--foot:12px;--edge:14px}
+ h1{font-size:25px}
+ #dock{width:min(366px,calc(100vw - 346px - env(safe-area-inset-left) - env(safe-area-inset-right)));border-radius:15px;padding:4px}
+ #dock button{font-size:11px;padding:6px 0;gap:3px;border-radius:11px}
+ #dock button svg{width:18px;height:18px}
  #dock i{margin:0 2px;height:18px}
+ #tip{display:none}#progress{bottom:calc(76px + env(safe-area-inset-bottom))}
+ #controls{--size:clamp(92px,28vh,116px);--jump:72px;--gutter:clamp(18px,4vw,40px);bottom:calc(8vh + env(safe-area-inset-bottom))}
+ #actions{gap:11px}
+ #actions #run{margin-bottom:5px}
+}
+@media(max-height:530px) and (max-width:730px) and (orientation:landscape){
+ #dock{width:min(70vw,340px)}
+ #dock button{padding:7px 0}
+ #dock button svg{display:none}
+ #controls{bottom:calc(63px + env(safe-area-inset-bottom))}
+ #progress{bottom:calc(65px + env(safe-area-inset-bottom))}
+ #progress input{width:19vw}
 }
 
  #boot{display:flex;align-items:center;justify-content:flex-end;flex-direction:column;background:#1a2224 url(a/view0.jpg) center/contain no-repeat;gap:14px;padding:0 12px calc(6vh + env(safe-area-inset-bottom));text-shadow:0 1px 7px #111;font-size:18px}
@@ -116,7 +144,7 @@ dialog p{border-top:1px solid #18161122;margin-top:21px;padding-top:16px;font-si
  @media(min-aspect-ratio:1/1){#boot{background-size:cover;background-image:linear-gradient(transparent 63%,#0a1116cf),url(a/view0.jpg)}}
  </style></head>
 <body>
-<canvas id="world" tabindex="0" aria-label="林村学校三维漫游。使用方向键移动，按一到六切换地点。"></canvas>
+<canvas id="world" tabindex="0" aria-label="林村学校三维漫游。摇杆或方向键移动，滑动环视，点跳跃按钮或按空格跳跃。"></canvas>
 <div class="shade"></div>
 <div class="hud">
  <header>
@@ -124,34 +152,42 @@ dialog p{border-top:1px solid #18161122;margin-top:21px;padding-top:16px;font-si
   <address><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>广东 · 吴川 · 大院林村</address>
  </header>
  <div class="tools">
+  <button id="tour" class="glass pill" aria-pressed="false" title="自动漫游 (P)"></button>
+  <button id="home" class="glass round" title="正对校门" aria-label="正对校门"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8m-16-1v10h5v-6h4v6h5V10"/></svg></button>
+  <button id="hide" class="glass round" title="隐藏界面 (H)" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M2 12q10-15 20 0-10 15-20 0Z"/><circle cx="12" cy="12" r="3"/></svg></button>
   <button class="glass round" id="info" title="操作说明" aria-label="操作说明"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.32 9a2.7 2.7 0 1 1 4.01 2.38Q12 12.06 12 13.7m0 3.33v.05" stroke-width="2"/></svg></button>
   <button class="glass round" id="full" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></button>
  </div>
- <button id="tour" class="glass pill" aria-pressed="false"></button>
  <div id="tip"></div>
  <div id="progress" hidden><span>00:00</span><input type="range" min="0" step=".05" aria-label="漫游进度"><span>01:07</span></div>
  <nav id="dock" class="glass" aria-label="切换地点"></nav>
- <div class="footright">
-  <button id="home" class="glass round" title="正对校门" aria-label="正对校门"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8m-16-1v10h5v-6h4v6h5V10"/></svg></button>
-  <button id="hide" class="glass round" title="隐藏界面 (H)" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M2 12q10-15 20 0-10 15-20 0Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+ <div id="controls" role="group" aria-label="自由漫游">
+  <div id="stick" aria-label="移动摇杆" role="group">
+   <svg viewBox="0 0 24 24"><path d="M10.6 2.1 12 .85l1.4 1.25ZM10.6 21.9 12 23.15l1.4-1.25ZM2.1 10.6.85 12l1.25 1.4ZM21.9 10.6 23.15 12l-1.25 1.4Z"/></svg><i></i>
+  </div>
+  <div id="actions">
+   <button id="run" title="切换奔跑（按住 Shift）" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="15.8" cy="3.75" r="1.8" fill="currentColor"/><path d="m4 11 4-4 5.5 1.1 3.6 4.1 4-.5M13.5 8.1 10 14l5.2 2.4-1.6 5M10 14l-3.5 4.4H2"/></svg>奔跑</button>
+   <button id="jump" title="跳跃（空格）"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15V3m-6.2 6.2L12 3l6.2 6.2M7 16c-2.4.5-4 1.3-4 2.3C3 20 7 21 12 21s9-1 9-2.7c0-1-1.6-1.8-4-2.3"/></svg>跳跃</button>
+  </div>
  </div>
- <div class="glass" id="stick"><svg viewBox="0 0 24 24"><path d="m10.6 2.5 1.4-1.3 1.4 1.3M10.6 21.5l1.4 1.3 1.4-1.3M2.5 10.6 1.2 12l1.3 1.4m19-2.8 1.3 1.4-1.3 1.4"/></svg><i></i></div>
 </div>
 <button id="clean" class="round glass" title="显示界面 (H)" aria-label="显示界面"><svg viewBox="0 0 24 24"><path d="M3 3 21 21M10 5.1Q17 4 22 12q-1.3 2-3 3.4m-3.5 2.4Q8 21 2 12q1-2 3.5-4m4 2a3 3 0 0 0 4.5 4.5"/></svg></button>
 <dialog>
  <button class="round" aria-label="关闭说明"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
  <h2>在学校里走走</h2>
  <dl>
- <dt>走动</dt><dd class="desktop">用 W A S D 或方向键走动，按住 Shift 加速。也可以点击地面或滚动滚轮。</dd><dd class="mobile">拖动左侧摇杆走动，也可以轻点地面前往。</dd>
- <dt>看四周</dt><dd>拖动画面环视。穿过大门后从天井左侧上楼，楼梯顶向左转，穿过二楼就能走到拱廊。</dd>
- <dt>换视角</dt><dd>底部可直达六个位置。点房子图标正对校门。鸟瞰时拖动旋转，滚轮或双指缩放。</dd>
- <dt class="desktop">快捷键</dt><dd class="desktop">1 至 6 切换位置，空格播放或暂停漫游，H 隐藏界面，Esc 返回。</dd>
+ <dt>走动</dt><dd class="desktop">按 W A S D 或方向键移动，按住 Shift 奔跑。也可以拖动左下角的摇杆，或点击地面前往。</dd><dd class="mobile">左手推摇杆移动，轻推慢走。右手在画面上滑动转向，也可以轻点地面前往。</dd>
+ <dt class="mobile">奔跑</dt><dd class="mobile">点「奔跑」加速，再点一次恢复走路。按钮亮起时可以边跑边跳。</dd>
+ <dt>跳跃</dt><dd class="desktop">按空格或点「跳跃」起跳。拖动画面转向。</dd><dd class="mobile">右手点「跳跃」起跳。左手继续推住摇杆，就能向前跳。</dd>
+ <dt>上楼</dt><dd>穿过校门，在天井左侧上楼。楼梯顶向左转，穿过二楼就能走到拱廊。</dd>
+ <dt>换视角</dt><dd>底部可直达六个位置。点房子图标回到校门。鸟瞰时拖动旋转，滚轮或双指缩放。</dd>
+ <dt class="desktop">快捷键</dt><dd class="desktop">1 至 6 切换位置，P 播放或暂停漫游，H 隐藏界面，Esc 返回。</dd>
  </dl>
  <p>依据《林村学校》视频、校友回忆和所提供的华光大帝挂图重建。门楼宽度按约 11 米估算。案台与牌位的样式、背面和周围村貌含推测，不能作为测绘依据。</p>
 </dialog>
 <div id="veil"></div>
 <div id="boot" role="status"><span>正在载入林村学校…</span><a href="views.html">浏览校园图集</a></div>
-<script src="walk.js" defer></script>
+<script src="walk.js?v=2" defer></script>
 </body><!--The MIT License
 
 Copyright © 2010-2024 three.js authors
