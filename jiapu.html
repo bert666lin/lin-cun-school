@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#173c37">
+<link rel="icon" href="data:,">
+<title>林村 · 林氏族谱</title>
+<style>
+:root{--pine:#173c37;--jade:#275849;--ink:#262f28;--red:#993524;--gold:#b79b65;--line:#d9cfb8;--fg:#70654e;--paper:#faf6eb;--light:#fffcf4;--song:'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif;--kai:'Kaiti SC',STKaiti,KaiTi,var(--song);--land:url(a/school.webp)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html,body{overscroll-behavior:none}
+body,h1,h2,h3,p,ul,ol,figure,dl,dd,blockquote{margin:0;padding:0}
+body{font:16px/1.7 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;color:var(--ink);background:var(--paper);height:100vh;height:100dvh;display:flex;flex-direction:column}
+body:before{content:"";pointer-events:none;position:fixed;inset:0;opacity:.048;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 210 210' width='210' height='210' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23765' filter='url(%23n)' d='M0 0h210v210H0z'/%3E%3C/svg%3E")}
+button,select,input{font:inherit;color:inherit;line-height:1.5}
+button{background:none;border:0;padding:0;cursor:pointer;white-space:nowrap;touch-action:manipulation;transition:background-color .18s,color .18s,box-shadow .18s}
+button:disabled{opacity:.35;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d69343;outline-offset:2px}
+a{color:var(--jade);text-underline-offset:4px}
+small,.small{font-size:13px;color:var(--fg)}
+h1,h2,h3{font-family:var(--song)}
+header{display:flex;align-items:center;justify-content:space-between;padding:env(safe-area-inset-top) max(env(safe-area-inset-right),3.1vw) 0 max(env(safe-area-inset-left),3.1vw);flex-shrink:0;color:#fff8e3;background:linear-gradient(104deg,#133733,#20493f 61%,#163832);border-bottom:3px double #cfb379;gap:20px;position:relative;z-index:1}
+.brand,.actions,nav,.find,.row,.switch,.line,.navBtns,.mark,.actions button,.icon,.src{display:flex;align-items:center}
+.brand{white-space:nowrap;gap:13px;height:80px;flex-shrink:0}
+.seal{color:#fff3cf;background:#a63e2d;outline:1px solid #f5d5a8;outline-offset:-4px;box-shadow:0 0 0 1px #c26044;border-radius:5px 3px;transform:rotate(-3deg);font:700 15px/1.02 var(--kai);letter-spacing:1px;padding:6px 5px 5px 6px}
+.brand h1{font:700 clamp(25px,2.4vw,36px)/1.2 var(--song);letter-spacing:.13em}
+.brand small{display:block;color:#e0d2b2;font:12px/1.5 var(--song);letter-spacing:.22em;margin-top:3px}
+nav{align-self:stretch;gap:clamp(20px,2.6vw,46px)}
+nav button{position:relative;color:#e6e5d9;height:100%;font:600 clamp(15px,1.25vw,19px) var(--song);letter-spacing:.07em}
+nav button[aria-current=true]{color:#ffdfa1}
+nav button[aria-current=true]:before{content:"";position:absolute;bottom:0;inset-inline:0;height:3px;background:#e7c481}
+.actions{gap:15px}
+.actions button,.icon{gap:10px;justify-content:center;min-height:42px}
+.find{padding:0 15px;border:1px solid #f6e6b255;border-radius:5px;font-size:14px;background:#06161321;color:#fff9e7}
+.lens{display:inline-block;position:relative;width:15px;height:15px;border:1.6px solid currentColor;border-radius:100%;margin:-3px 3px 0 0;flex-shrink:0}
+.lens:after{position:absolute;content:"";width:7px;height:1.6px;border-radius:4px;transform:rotate(45deg);right:-5px;bottom:-3px;background:currentColor}
+.icon{font:25px/1 system-ui,sans-serif;width:42px;border-radius:50%}
+#leave{border:1px solid #fff4}
+main{flex:1;min-height:0;position:relative;overflow:auto;overscroll-behavior:contain}
+#tree{height:100%;display:grid;grid-template-columns:minmax(0,1.92fr) minmax(351px,1fr)}
+#map{min-width:0;min-height:0;position:relative;display:flex;flex-direction:column;isolation:isolate}
+.window:after,.front:before{content:"";background:var(--land) center bottom/100% auto no-repeat var(--paper);background-blend-mode:multiply;opacity:.87;pointer-events:none}
+.window:after{display:block;flex:none;width:100%;aspect-ratio:5.42;position:sticky;left:0;margin-top:auto}
+.front:before{position:absolute;inset:0;z-index:-1}
+.switch{justify-content:space-between;gap:10px;margin:0 4.2%;padding:14px 0 12px;border-bottom:1px solid var(--line);flex-shrink:0}
+.navBtns{gap:clamp(16px,2vw,36px)}
+.navBtns button,.back{height:38px;color:var(--fg);font-size:15px;letter-spacing:.035em}
+.navBtns button[aria-current=true]{color:var(--red);font-weight:650}
+.navBtns button[aria-current=true]:before{content:"";display:inline-block;width:7px;height:7px;margin:0 7px 3px 0;background:var(--red);transform:rotate(45deg)}
+.back{color:var(--jade);font-size:14px}
+.window{display:flex;flex-direction:column;overflow:auto;min-height:0;scrollbar-width:thin;scrollbar-color:#b6aa8c77 transparent;flex:1;overscroll-behavior-x:contain}
+.diagram{--gap:clamp(26px,4.7vh,54px);--col:clamp(68px,8.2vw,134px);--rail:#a08656;--v:clamp(112px,14.7vh,134px);flex:none;width:max-content;min-width:100%;display:flex;flex-direction:column;align-items:center;padding:clamp(22px,4vh,54px) 19px 7px;position:relative}
+.diagram button{font-family:var(--song);position:relative}
+.up{color:var(--jade);font-size:17px;font-weight:600;letter-spacing:.08em;display:flex;align-items:center;gap:11px;padding:4px 14px;border:1px solid #b3bbab;background:#f4f4e6;border-radius:3px;margin-bottom:calc(var(--gap)*.63);min-height:37px}
+.up span{font:14px sans-serif;letter-spacing:.03em}
+.up:after{content:"";position:absolute;left:50%;top:100%;height:calc(var(--gap)*.63 + 1px);border-left:1px solid var(--rail)}
+.up.gap:after{border-left-style:dashed}
+.root,.node{outline:1px solid #cdb88c;outline-offset:-5px;box-shadow:0 3px 7px #563c1312,0 1px 1px #6e562d25;background:#fffbef;border:1px solid #9e8556;border-radius:3px;color:var(--pine)}
+.root{min-width:150px;padding:10px 22px;display:grid;justify-items:center;gap:1px}
+.root strong{font:700 26px/1.32 var(--song);letter-spacing:.13em;padding-left:.13em}
+.root span{font:14px/1.55 var(--song);letter-spacing:.09em}
+.diagram [aria-current=true]{background:linear-gradient(105deg,#8c2f22,#a53c2b);color:#fff6e1;border-color:#782919;outline-color:#e0b784;box-shadow:0 4px 10px #83342124}
+.kids{display:flex;list-style:none;position:relative;width:max-content;padding-top:var(--gap)}
+.kids:before{content:"";position:absolute;top:0;left:50%;height:calc(var(--gap)/2);border-left:1px solid var(--rail)}
+.kids>li{display:flex;flex-direction:column;align-items:center;min-width:var(--col);position:relative}
+.kids>li:before{content:"";height:calc(var(--gap)/2);border-top:1px solid var(--rail);inset:calc(var(--gap)/-2) 0 auto;position:absolute;pointer-events:none}
+.kids>li:first-child:before{left:50%}.kids>li:last-child:before{right:50%}
+.kids>li:after{content:"";position:absolute;left:50%;top:calc(var(--gap)/-2);height:calc(var(--gap)/2);border-left:1px solid var(--rail)}
+.kids>li.succ:after{border-left:2px dotted var(--red)}
+.node{height:var(--v);width:clamp(58px,5.2vw,76px);display:flex;flex-direction:column;justify-content:center;gap:6px;align-items:center}
+.node strong{writing-mode:vertical-rl;letter-spacing:.1em;font-size:clamp(20px,min(1.8vw,2.88vh),26px);line-height:1.1}
+.node span{font:13px/1.2 var(--song);color:var(--red);font-weight:650;letter-spacing:.04em}
+.node[aria-current=true] span{color:#ffe4ba}
+.kids .kids{--gap:30px}
+.kids .kids>li{min-width:calc(var(--col)*.89)}
+.kids .kids .node,.more{border:1px solid #ac9a71;background:#fdf9ed;outline:none;color:var(--jade);width:auto;height:auto;padding:6px 10px;min-height:40px;font-size:16px;border-radius:3px;box-shadow:0 2px 5px #5a482114}
+.kids .kids .node strong{writing-mode:horizontal-tb;font-size:18px;letter-spacing:.04em}
+.more{margin-top:12px;font:14px/1.35 var(--song);min-height:35px;padding:4px 7px}
+button.tip{display:none}
+.tip{font-size:13px;letter-spacing:.04em;color:#675d48;margin-top:15px;padding:4px 10px;text-align:center}
+aside{min-height:0;overflow:auto;border-left:1px solid var(--line);background:linear-gradient(90deg,#7357270a,transparent 24px),#fffdf79c;padding:clamp(27px,4vh,54px) clamp(22px,2.7vw,54px) 45px;scrollbar-width:thin}
+.mark{justify-content:space-between;gap:8px;margin-bottom:14px;color:var(--fg);font-size:14px;letter-spacing:.07em}
+.trace{color:var(--jade);font-size:14px;border-bottom:1px solid #899d8d;min-height:32px;letter-spacing:.04em}
+.person h2{font:700 clamp(34px,3.3vw,50px)/1.24 var(--song);letter-spacing:.12em;color:var(--pine)}
+.person h3{font:600 17px/1.55 var(--song);letter-spacing:.14em;color:var(--red);margin:6px 0}
+.person .identity{border-bottom:3px double #cdbf9e;padding-bottom:17px;margin-bottom:18px}
+.person p,.essay p,.trail p{line-height:1.95;text-align:justify;letter-spacing:.025em}
+.person p{font-family:var(--song);font-size:17px;font-weight:500;margin:12px 0}
+.person .alias{margin:8px 0 0;color:var(--fg);font:15px/1.7 var(--song)}
+dl{display:grid;grid-template-columns:3.1em 1fr;row-gap:12px;line-height:1.8;font-size:15px;margin:21px 0}
+dt{color:var(--fg);font-weight:550;letter-spacing:.09em}
+.link{display:inline-block;color:var(--jade);font-family:var(--song);font-weight:700;font-size:17px;border-bottom:1px solid #84988d91;line-height:1.5;margin:0 12px 5px 0}
+.link i{font:12px sans-serif;color:var(--red);padding-left:4px}
+.remark{font:14px/1.85 sans-serif;color:#7e382b;padding:11px 15px;background:#ad47230d;border-left:2px solid #b97559;margin:14px 0 22px}
+.src{border-top:1px solid var(--line);flex-wrap:wrap;gap:7px 10px;color:var(--fg);font-size:13px;padding-top:18px;margin-top:18px}
+.page{display:inline-block;color:var(--jade);padding:5px 8px;border:1px solid #a4af98;border-radius:3px;font-size:14px}
+body:has(dialog[open]) main{overflow:hidden}
+.overlay{border:1px solid var(--gold);color:var(--ink);background:var(--paper);max-width:min(620px,96vw);max-height:90vh;max-height:90dvh;width:100%;padding:0;box-shadow:0 20px 90px #0e211a4d;border-radius:7px}
+dialog::backdrop{background:#0c1a19a1;backdrop-filter:blur(4px)}
+.overlay[open]{display:flex;flex-direction:column;overflow:hidden}
+.line{justify-content:space-between;padding:13px 22px;border-bottom:1px solid var(--line);flex-shrink:0;gap:12px}
+.line h2{font:650 22px/1.4 var(--song);letter-spacing:.065em}
+.content{padding:16px 24px 28px;overflow:auto;overscroll-behavior:contain}
+#query{width:calc(100% - 44px);padding:12px;margin:18px 22px 2px;min-height:47px;background:var(--light);border:1px solid #b5aa8f;border-radius:4px;font:16px sans-serif}
+.results button,.track button{display:flex;align-items:center;gap:8px 15px;border-bottom:1px solid #cebfa766;width:100%;padding:11px 0;text-align:left;white-space:normal}
+.results b,.track b{font:650 19px/1.7 var(--song);color:var(--pine);min-width:3.2em}
+.results span,.track span{color:var(--fg);font-size:14px}
+.results em{color:var(--red);font:14px/1.4 var(--song);margin-left:auto}
+.track .jump{font-size:14px;color:var(--red);padding:8px 0;border-bottom:1px dashed var(--gold)}
+#facsimile{max-height:97dvh;height:100%;max-width:min(98vw,1080px)}
+#facsimile .line{padding:8px 18px;font-size:15px}
+#facsimile select{font-size:16px;background:var(--light);border:1px solid var(--line);padding:4px;border-radius:3px}
+#picture{flex:1;overflow:auto;background:#e2dccd;overscroll-behavior:contain;padding:10px}
+#picture img{display:block;margin:0 auto;object-fit:contain;max-width:100%;max-height:100%;width:auto;height:auto;box-shadow:0 2px 9px #0002;cursor:zoom-in}
+#picture.open img{max-height:none;max-width:none;width:max(900px,100%);cursor:zoom-out}
+#picture.open img.mapPage{width:1800px}
+#facsimile .line button:not(.icon){min-height:39px;padding:0 8px;color:var(--jade)}
+.reader{max-width:980px;margin:auto;padding:clamp(26px,5vw,70px) clamp(22px,6vw,90px) 80px}
+.reader h2{font-size:clamp(29px,3.6vw,45px);letter-spacing:.13em;line-height:1.35;color:var(--pine);margin:6px 0 12px}
+.reader h3{font-size:23px;letter-spacing:.075em;color:var(--pine);margin-bottom:9px}
+.reader .lead{color:var(--fg);font-size:15px}
+.front{padding-bottom:min(19vw,166px);position:relative;isolation:isolate;text-align:center;border-bottom:1px solid var(--line)}
+.front:before{background-size:100% auto}
+.essay section{margin-top:28px}
+.essay p,.trail p{font:500 18px/2 var(--song)}
+.essay small{display:block;margin-top:9px}
+.trail,.notes{margin-top:30px}
+.trail section{position:relative;border-left:1px solid #b4a078;padding:0 0 35px 30px;margin-left:6px}
+.trail section:before{content:"";height:10px;width:10px;border:3px solid var(--paper);background:var(--red);position:absolute;left:-8.5px;top:7px;transform:rotate(45deg)}
+.trail small{color:var(--red);letter-spacing:.12em}
+.trail .link{margin-top:11px;font-size:18px}
+.thumb{float:right;margin:0 0 12px 16px;overflow:hidden;width:90px;height:132px;position:relative;background:white;box-shadow:1px 2px 7px #0002}
+.thumb img{width:167%;position:absolute;top:-29%;left:-33.5%}
+.photos{display:flex;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.photos .thumb{margin:0}
+.notes h3{color:var(--red);margin:32px 0 0}
+.notes section{border-bottom:1px solid var(--line);padding:18px 0}
+.notes h4{font:700 19px/1.6 var(--song);margin:0 0 5px}
+.notes section p{margin:6px 0 10px}
+.notes small{display:block}
+.notes .page{margin:3px 6px 3px 0}
+.all{color:var(--jade);font-weight:550;font-size:14px;min-height:38px;letter-spacing:.035em}
+.back{margin-right:18px}
+#overview{max-width:min(1000px,96vw)}
+.origins{margin:0 0 6px}.origins span{font:15px var(--song);color:var(--red)}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin:10px 0}
+.rooms h3{border-bottom:2px solid var(--gold);padding:6px 0;font-size:15px;color:var(--fg)}
+.rooms h3 .link{font-size:21px}
+.rooms section{padding:6px 0;border-bottom:1px solid var(--line)}
+.rooms small{color:var(--red)}
+.rooms section div .link{font-size:15px;margin-bottom:2px}
+.rooms section div small{color:var(--fg)}
+@media(max-width:900px){
+ .rooms{gap:15px}.back{margin-right:9px}.back span{display:none}.back{font-size:23px;min-width:25px}
+}
+@media(max-width:760px){
+ .rooms{grid-template-columns:1fr}
+ .rooms section{padding:8px 0}
+ .rooms section div{padding-left:16px}
+}
+@media(max-width:430px){
+ .navBtns{gap:10px!important}.back{margin-right:2px;min-width:24px;font-size:23px!important}
+ .switch{gap:4px}.all{font-size:13px}
+}
+@media(max-width:350px){
+ .switch{margin:0 8px!important}
+ .navBtns{gap:7px!important}
+}
+@media(hover:hover){
+ .link:hover,.trace:hover,.navBtns button:hover,.back:hover,.all:hover{color:var(--red);border-color:var(--red)}
+ .diagram button:not([aria-current=true]):hover,.page:hover{background:#efecda;box-shadow:0 3px 11px #946c372b;border-color:var(--jade);color:var(--jade)}
+ nav button:hover{color:#ffdfa1}.actions button:hover{background:#ffffff19}
+ .results button:hover,.track button:hover,.icon:hover{background:#79663f0d}
+}
+@media(max-width:1080px){
+ .find{padding:0 12px}.find .extra{display:none}.actions{gap:8px}
+ .navBtns{gap:16px}.navBtns button{font-size:14px}
+ .diagram{--col:clamp(60px,7.5vw,86px)}
+ .kids .kids .node strong{font-size:16px}
+ .kids .kids .node{padding:5px 7px}
+}
+@media(max-width:900px){
+ header{gap:8px;padding-inline:max(2vw,env(safe-area-inset-left)) max(2vw,env(safe-area-inset-right))}
+ .brand{gap:9px;height:69px}
+ nav{gap:14px}
+ .find .caption{display:none}.find{width:42px;padding:0}
+ .switch{margin:0 3%}.navBtns{gap:11px}
+ #tree{grid-template-columns:minmax(0,1.6fr) minmax(310px,1fr)}
+ aside{padding:16px 20px 25px}.navBtns button,.back{font-size:13px}
+ .node{width:52px}.diagram{--col:59px}
+ .kids .kids .node{width:42px;min-height:76px}
+ .kids .kids .node strong{writing-mode:vertical-rl;line-height:1.22}
+}
+@media(max-width:760px){
+ header{display:grid;grid-template-columns:1fr auto;row-gap:0;padding-inline:max(17px,env(safe-area-inset-left)) max(17px,env(safe-area-inset-right))}
+ .brand{height:63px;gap:12px}.brand h1{font-size:24px;letter-spacing:.11em}
+ .brand small{font-size:11px;letter-spacing:.12em}.seal{font-size:13px}
+ .find .caption{display:inline}.find{width:auto;padding:0 12px}
+ .actions button{min-height:38px}.actions .icon{width:38px}
+ nav{grid-row:2;grid-column:1/-1;justify-content:space-between;gap:5px}
+ nav button{font-size:15px;height:42px;letter-spacing:.03em}
+ #tree{display:block;height:auto}
+ #map{min-height:0;border-bottom:1px solid #bba878}
+ .window:after{height:106px;aspect-ratio:auto;background-size:max(100%,552px) auto}
+ .switch{padding:5px 0;margin:0 4%}
+ .navBtns{gap:clamp(10px,4vw,26px)}
+ .navBtns button,.back{font-size:14px}
+ .navBtns button[aria-current=true]:before{margin-right:4px;width:5px;height:5px}
+ .diagram{--gap:25px;--col:clamp(49px,15.5vw,82px);--v:98px;padding:16px 6px 0}
+ .up{font-size:16px;min-height:34px;padding:3px 11px}
+ .root{min-width:125px;padding:7px 15px}
+ .root strong{font-size:22px}.root span{font-size:13px}
+ .node{width:clamp(44px,12vw,55px);gap:4px;outline-offset:-4px}.node strong{font-size:19px}
+ .node span{font-size:12px}.kids .kids{--gap:22px}
+ .kids .kids .node{width:39px;min-height:68px}
+ div.tip{display:none}button.tip{display:inline-block}
+ .tip{margin:11px 0 0;font-size:12px}
+ .more{font-size:12px;padding:3px 5px}
+ .tip{color:var(--jade);text-decoration:underline;text-underline-offset:4px;min-height:34px}
+ aside{border:0;padding:20px 22px max(44px,env(safe-area-inset-bottom));background:#fffcf3}
+ .mark{margin-bottom:8px}.person .identity{padding-bottom:12px}
+ .person h2{font-size:34px;display:inline-block}.person h3{display:inline-block;margin:0 0 0 10px;letter-spacing:.06em;font-size:15px}
+ .person .alias{margin-top:4px}.person p{margin:10px 0}
+ .reader{padding:26px 21px 48px}.reader h3{font-size:20px}
+ .essay p,.trail p{font-size:17px;line-height:1.87}
+ .front{padding-bottom:20vw}
+ .trail section{padding-left:20px}.thumb{width:65px;height:96px}
+ .line{padding:9px 15px}.line h2{font-size:19px}
+ .content{padding:14px 16px 22px}
+ #facsimile{max-width:100%;width:100%;max-height:100%;border:0;border-radius:0}
+ #facsimile .line{padding:7px 12px;gap:6px}
+ .results button,.track button{gap:8px}
+ .results b,.track b{font-size:17px}
+ .results em{font-size:13px;max-width:7.2em}
+}
+@media(max-width:385px){
+ .brand{gap:7px}.brand small{letter-spacing:.045em}.brand h1{font-size:22px}
+ .find .caption{display:none}.find{width:38px;padding:0}
+ nav button,.navBtns button,.back{font-size:13px}.navBtns{gap:9px}
+ .diagram{--col:15vw;--v:91px}
+ .node{width:42px}.node strong{font-size:18px}.node span{font-size:11px}
+}
+@media(min-width:761px) and (max-height:760px){
+ aside{padding-top:19px;padding-bottom:20px}.mark{margin-bottom:9px}.person .identity{margin-bottom:12px;padding-bottom:12px}
+ .person p{line-height:1.8}dl{row-gap:9px;margin:16px 0}
+ .diagram{--gap:28px;padding-top:16px;--v:108px}
+ .switch{padding-block:7px}.tip{margin-top:10px}
+ .node strong{font-size:20px}.node{gap:4px}
+ .root{padding:7px 17px}.root strong{font-size:23px}
+}
+@media(max-height:530px) and (orientation:landscape){
+ .brand{height:50px}.brand h1{font-size:22px}.brand small{display:none}.switch{padding-block:3px}
+ .diagram{--v:98px;--gap:22px;padding:10px 5px 0}.node strong{font-size:18px}
+ .root{padding:7px 15px}.root strong{font-size:20px}
+ .window{overflow:auto}.overlay{max-height:96dvh}
+}
+@media(prefers-reduced-motion:no-preference){
+ .diagram,.person,.reader,.overlay[open]{animation:ink .28s ease-out}
+ @keyframes ink{from{opacity:.55;transform:translateY(4px)}}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style></head>
+<body>
+<header>
+ <div class="brand"><span class="seal">吴川<br>林村</span><div><h1>林氏族谱</h1><small>乙巳年 · 二〇二五年重修</small></div></div>
+ <nav aria-label="族谱分卷"><button data-view="tree">世系图</button><button data-view="route">迁徙记</button><button data-view="village">林村志</button><button data-view="notes">校勘录</button><button data-page="1">翻原谱</button></nav>
+ <div class="actions"><button class="find" aria-label="查人名、字号或房支"><i class="lens"></i><span class="caption">查人名<span class="extra">、字号、房支</span></span></button><button class="icon" id="leave" aria-label="返回祠堂" title="返回祠堂" hidden>×</button></div>
+</header>
+<main tabindex="-1"></main>
+<dialog class="overlay" id="overview" aria-labelledby="overTitle">
+ <div class="line"><h2 id="overTitle">林村各房总览</h2><button class="icon" aria-label="关闭总览" data-close>×</button></div>
+ <div class="content"></div>
+</dialog>
+<dialog class="overlay" id="lookup" aria-labelledby="searchTitle">
+ <div class="line"><h2 id="searchTitle">人物索引</h2><button class="icon" aria-label="关闭索引" data-close>×</button></div>
+ <input id="query" type="search" autocomplete="off" placeholder="搜姓名、字、号、配偶或房名" aria-label="搜索族谱" autofocus>
+ <div class="content"><small id="count" aria-live="polite"></small><div class="results"></div></div>
+</dialog>
+<dialog class="overlay" id="lineage" aria-labelledby="lineTitle">
+ <div class="line"><h2 id="lineTitle"></h2><button class="icon" aria-label="关闭世系" data-close>×</button></div>
+ <div class="content"></div>
+</dialog>
+<dialog class="overlay" id="facsimile" aria-label="原谱阅览">
+ <div class="line"><b>重修原谱</b><select id="choose" aria-label="跳到原谱页"></select><button class="icon" aria-label="关闭原谱" data-close>×</button></div>
+ <div id="picture"><img alt=""></div>
+ <div class="line"><button id="prev">‹ 上一页</button><button id="zoom">放大原页</button><button id="next">下一页 ›</button></div>
+</dialog>
+<script>const {people,village,pages}={"people":[{"id":"比干","name":"比干","era":"长林","title":"林姓太始祖","wife":"有妫氏（妫读如归）","life":"谱传约公元前1029年卒","bio":"谱载比干是商王文丁之子，任少师，因直谏遇害。有妫氏避难牧野，后生林坚。","tomb":"谱载在朝歌以北，今河南卫辉。","pages":[6,7,8]},{"id":"林坚","name":"林坚","era":"长林","gen":1,"father":"比干","title":"受姓始祖","alias":"初名泉","life":"谱传约公元前1028年生","bio":"相传有妫氏在长林石室生子，因泉水养活一家，给孩子取名泉。周武王赐姓林，改名坚，食邑清河。谱中又称博陵公。","note":"迁移图所列清河、博陵两处封迁的年份与叙述先后不合，具体年份待考。","pages":[5,6,9,29,30]},{"id":"林放","name":"林放","era":"长林","gen":23,"ancestor":"林坚","title":"孔门弟子","alias":"字子丘","life":"谱载公元前552年生，公元前480年卒","wife":"芊氏","bio":"春秋末期鲁国博邑人，以向孔子问礼著称，后世入孔庙享祭。谱载周敬王时受封大夫。","tomb":"山东汶上县。","note":"正文说迁居齐鲁的可能是林放或其父辈，迁移图仅列林放。","pages":[10,29]},{"id":"林通","name":"林通","era":"长林","gen":24,"father":"林放","pages":[10]},{"id":"林颍","name":"林颍","era":"长林","gen":63,"ancestor":"林坚","bio":"曾任黄门侍郎。","note":"按其子林禄为长林六十四世上推一代。林坚至此的逐代世系未详。","pages":[12,29]},{"id":"林禄","name":"林禄","era":"晋安","gen":1,"father":"林颍","title":"晋安林始祖","alias":"字世荫，谱载追封晋安郡王","life":"西晋泰始十年（274年）生，东晋永和十二年（356年）卒","wife":"孔氏","bio":"长林六十四世。早年出镇下邳，后移镇建邺。东晋太宁三年（325年），奉命镇守晋安郡，举家迁往今福建福州，谱称“林禄入闽”。","tomb":"温陵九龙岗。","pages":[11,12,13,29]},{"id":"林景","name":"林景","era":"晋安","gen":2,"father":"林禄","pages":[12]},{"id":"林暹","name":"林暹","era":"晋安","gen":2,"father":"林禄","pages":[12]},{"id":"林茂","name":"林茂","era":"晋安","gen":10,"ancestor":"林禄","title":"莆田林始祖","alias":"字汝盛","life":"南朝梁中大通六年（534年）生，隋大业十三年（617年）卒","wife":"纳刺都氏","bio":"隋开皇十一年（591年）任右丞。由晋安迁往莆田尊贤里北螺村，成为莆田林氏开基始祖。","tomb":"与夫人合葬于北螺村紫霄岩下上丘山。","note":"第11页“晋代林茂”与本传生卒年不符，年代据第14页。","pages":[11,14,29]},{"id":"林孝宝","name":"林孝宝","era":"晋安","gen":11,"father":"林茂","pages":[14]},{"id":"林披","name":"林披","era":"晋安","gen":16,"ancestor":"林禄","title":"九牧林始祖","alias":"字茂则","life":"唐开元二十一年（733年）生","wife":"郑氏生苇、藻、著、荐、晔，陈氏生蕴、蒙、迈，朱氏生蔇。","bio":"唐天宝十一载（752年）明经科及第。曾任潭州刺史、康州刺史、太子詹事等。谱载九子皆任刺史，故称“九牧林家”。","pages":[11,15]},{"id":"林苇","name":"林苇","era":"晋安","gen":17,"father":"林披","title":"九牧长房","alias":"字敏树","wife":"胡氏","bio":"林披长子。唐建中年间（780—783年）明经科及第，授朝散大夫，后任端州刺史。","tomb":"谱载九兄弟合葬于莆田城西尊贤里福平山，枫林积翠庵后。","pages":[15,16,17]},{"id":"林藻","name":"林藻","era":"晋安","gen":17,"father":"林披","title":"容州刺史","pages":[15,16]},{"id":"林著","name":"林著","era":"晋安","gen":17,"father":"林披","title":"横州刺史","pages":[15,16]},{"id":"林荐","name":"林荐","era":"晋安","gen":17,"father":"林披","title":"韶州刺史","pages":[15,16]},{"id":"林晔17","name":"林晔","era":"晋安","gen":17,"father":"林披","title":"通州刺史","pages":[15,16]},{"id":"林蕴","name":"林蕴","era":"晋安","gen":17,"father":"林披","title":"邵州刺史","pages":[15,16]},{"id":"林蒙","name":"林蒙","era":"晋安","gen":17,"father":"林披","title":"循州刺史","pages":[15,16]},{"id":"林迈","name":"林迈","era":"晋安","gen":17,"father":"林披","title":"刺史","note":"第16页作“累州刺史”，州名待考。","pages":[15,16]},{"id":"林蔇","name":"林蔇","era":"晋安","gen":17,"father":"林披","title":"福唐刺史","pages":[15,16]},{"id":"林恕","name":"林恕","era":"晋安","gen":18,"father":"林苇","pages":[16]},{"id":"林应","name":"林应","era":"晋安","gen":18,"father":"林苇","pages":[16]},{"id":"林惠","name":"林惠","era":"晋安","gen":18,"father":"林苇","pages":[16]},{"id":"林贲","name":"林贲","era":"晋安","gen":24,"ancestor":"林禄","bio":"长子林矩、次子林伯材、三子林国华，分为上林、中林、下林。","note":"原谱列为晋安二十四世，未载其与九牧各房之间的逐代关系。","pages":[11,18]},{"id":"林矩","name":"林矩","era":"晋安","gen":25,"father":"林贲","title":"监簿上林始祖","alias":"字元晦","wife":"陈氏、施氏","bio":"北宋元丰二年（1079年）参加乡试，次年进士及第，初任福州长乐尉。弟林国华的第三子林兑入嗣。","pages":[18]},{"id":"林伯材","name":"林伯材","era":"晋安","gen":25,"father":"林贲","title":"司户中林始祖","bio":"林贲次子，官至司户。","pages":[18]},{"id":"林国华","name":"林国华","era":"晋安","gen":25,"father":"林贲","title":"贡元下林始祖","alias":"字德甫","wife":"郑氏","bio":"林贲三子。北宋熙宁年间（1068—1077年）两中贡元。","pages":[18]},{"id":"林辉","name":"林辉","era":"晋安","gen":26,"father":"林国华","pages":[18]},{"id":"林煌","name":"林煌","era":"晋安","gen":26,"father":"林国华","pages":[18]},{"id":"林兑","name":"林兑","era":"晋安","gen":26,"father":"林国华","adopt":"林矩","bio":"林国华第三子，出嗣伯父林矩。霞街始祖林永是其裔孙。","pages":[18,20]},{"id":"林需","name":"林需","era":"晋安","gen":26,"father":"林国华","pages":[18]},{"id":"林时杰","name":"林时杰","era":"晋安","gen":30,"ancestor":"林兑","title":"时杰公","note":"原谱称“时杰公”。林兑与时杰公之间的三代姓名未载。","pages":[20]},{"id":"林永","name":"林永","era":"霞街","gen":1,"father":"林时杰","title":"霞街始祖","alias":"字长修，号兰屿","life":"南宋绍兴年间（1131—1162年）生","wife":"睦氏","bio":"晋安三十一世，福建莆田人。南宋淳熙年间先后任琼州府教授、儋州学正。绍熙年间（1190—1194年）任满，举家自儋州迁往吴川吴阳霞街定居。","tomb":"与睦氏合葬于吴川长岐苏村蓝溪岭。1997年重修。","pages":[19,20,21,22,29]},{"id":"林屏山","name":"林屏山","era":"霞街","gen":2,"father":"林永","title":"东谷公","alias":"号东谷","wife":"梁氏","bio":"林永长子。谱载乡举孝廉，例赠文林郎，曾任山东济阳县知县。","tomb":"葬地未详。林永墓旁所见为后人祭祀所建。","pages":[20,23]},{"id":"林兼山","name":"林兼山","era":"霞街","gen":2,"father":"林永","pages":[20]},{"id":"林可山","name":"林可山","era":"霞街","gen":2,"father":"林永","pages":[20]},{"id":"林材","name":"林材","era":"霞街","gen":3,"father":"林屏山","title":"竹轩公","alias":"号竹轩","wife":"潘氏","pages":[23]},{"id":"林阳","name":"林阳","era":"霞街","gen":3,"father":"林屏山","pages":[23]},{"id":"林栋3","name":"林栋","era":"霞街","gen":3,"father":"林屏山","note":"与霞街十世吉村公同名。","pages":[23]},{"id":"林成甫","name":"林成甫","era":"霞街","gen":4,"father":"林材","title":"述斋公","alias":"号述斋","wife":"竹山黄氏生芳远、明远，续娶唐氏，生仕远。","bio":"谱载南宋时任琼州府教授。霞街以其三子分长房、二房、三房。","tomb":"霞街白沙演武亭后。","pages":[23,24]},{"id":"林岁甫","name":"林岁甫","era":"霞街","gen":4,"father":"林材","pages":[23]},{"id":"林芳远","name":"林芳远","era":"霞街","gen":5,"father":"林成甫","title":"霞街长房始祖","bio":"林成甫长子，母为竹山黄氏。林明远之子林岩入嗣。","pages":[23,24]},{"id":"林明远","name":"林明远","era":"霞街","gen":5,"father":"林成甫","title":"霞街二房始祖","alias":"字昌白，号清泉，谥德勲","life":"元至元癸未年（1283年）三月十五日生","wife":"潘氏","bio":"林成甫次子，母为竹山黄氏，族中尊为清泉祖。长兄芳远、弟仕远分立长房和三房。","tomb":"霞街丝茅岭，俗称“金线吊芙蓉”。墓曾几度埋于沙下，清咸丰年间才重见天日。","pages":[23,24]},{"id":"林仕远","name":"林仕远","era":"霞街","gen":5,"father":"林成甫","title":"霞街三房始祖","bio":"林成甫三子，母为唐氏。","pages":[23,24]},{"id":"林汝泰","name":"林汝泰","era":"霞街","bio":"林明远之子林崇入嗣。","pages":[24]},{"id":"林嵩","name":"林嵩","era":"霞街","gen":6,"father":"林明远","title":"景高公","alias":"号景高，谥克绍","life":"元大德癸卯年（1303年）正月十五日生","wife":"黄氏","bio":"清泉祖林明远长子。","tomb":"霞街白沙。黄氏葬在清泉祖墓左下。","pages":[24,25]},{"id":"林岩","name":"林岩","era":"霞街","gen":6,"father":"林明远","adopt":"林芳远","pages":[24]},{"id":"林崇","name":"林崇","era":"霞街","gen":6,"father":"林明远","adopt":"林汝泰","pages":[24]},{"id":"林广","name":"林广","era":"霞街","gen":7,"father":"林嵩","pages":[25]},{"id":"林森","name":"林森","era":"霞街","gen":7,"father":"林嵩","pages":[25]},{"id":"林澄","name":"林澄","era":"霞街","gen":7,"father":"林嵩","title":"淡菴公","alias":"字本洁，号淡菴，谥正实","life":"谱载约生于元末，明永乐年间卒，享年八十八岁","wife":"史村张氏","bio":"林嵩三子。曾运送物料进京，返乡途中病故。","tomb":"与张氏合葬于樟铺。清嘉庆庚午年（1810年）腊月重修。","note":"确切生卒年未载。长子林昱生于1415年，父子年代与所载享年仍待核对。","pages":[25,26]},{"id":"林昱","name":"林昱","era":"霞街","gen":8,"father":"林澄","title":"德明公","alias":"字德明，谥清居乐士","life":"明永乐乙未年（1415年）十一月十三日生","wife":"黄氏","pages":[25,26]},{"id":"林晔8","name":"林晔","era":"霞街","gen":8,"father":"林澄","pages":[25]},{"id":"林杰","name":"林杰","era":"霞街","gen":8,"father":"林澄","pages":[25]},{"id":"林煦","name":"林煦","era":"霞街","gen":8,"father":"林澄","pages":[25]},{"id":"林坦","name":"林坦","era":"霞街","gen":9,"father":"林昱","title":"文善公","alias":"号文善，谥耆翁","life":"明正统丁巳年（1437年）十二月十六日生","wife":"新容村蔡氏","pages":[26]},{"id":"林曾","name":"林曾","era":"霞街","gen":9,"father":"林昱","pages":[26]},{"id":"林埙","name":"林埙","era":"霞街","gen":9,"father":"林昱","pages":[26]},{"id":"林栋10","name":"林栋","era":"霞街","gen":10,"father":"林坦","title":"吉村公","alias":"号吉村，谥事守","life":"明成化丁亥年（1467年）二月生","wife":"莫氏","bio":"林坦长子，育有四子。","note":"本传婚配句误作“林坦娶莫氏”，据同页林坦、林栋、林季南三传校作林栋。","pages":[26]},{"id":"林樑","name":"林樑","era":"霞街","gen":10,"father":"林坦","pages":[26]},{"id":"林日章","name":"林日章","era":"霞街","bio":"林栋之子林德乾入嗣。","pages":[26]},{"id":"林召南","name":"林召南","era":"霞街","gen":11,"father":"林栋10","pages":[26]},{"id":"林周南","name":"林周南","era":"霞街","gen":11,"father":"林栋10","pages":[26]},{"id":"林季南","name":"林季南","era":"霞街","gen":11,"father":"林栋10","title":"敦直公","alias":"号爱麟，谥敦直","life":"明弘治辛酉年（1501年）生","wife":"西门常氏","bio":"吉村公林栋第三子。","pages":[26]},{"id":"林德乾","name":"林德乾","era":"霞街","gen":11,"father":"林栋10","adopt":"林日章","pages":[26]},{"id":"林鸣谦","name":"林鸣谦","era":"霞街","gen":12,"father":"林季南","pages":[26]},{"id":"林鸣豫","name":"林鸣豫","era":"霞街","gen":12,"father":"林季南","title":"鸣豫公","alias":"字于和，号隐予，谥从厚","life":"明嘉靖壬寅年（1542年）九月十九日生","wife":"先娶吴氏，后续娶余氏，余氏生养奇。","bio":"季南公次子。","tomb":"与吴氏、余氏合葬于霞街白鸠岭，坐甲向庚兼卯酉。墓形如鸭蛋，俗称“鸭蛋坟”。1782年春重修，1816年秋再修立碑。","pages":[26,27]},{"id":"林鸣雁","name":"林鸣雁","era":"霞街","gen":12,"father":"林季南","pages":[26]},{"id":"林养奇","name":"林养奇","era":"霞街","gen":13,"father":"林鸣豫","title":"心磐公","alias":"字体明，号心磐，谥质正","life":"明万历戊寅年（1578年）四月二十三日生，崇祯壬午年（1642年）十月初六日卒，谱载享年六十五岁","wife":"塘交郭屋村刘氏（谥慎俭）、黄坡薛村薛氏（谥端俭）","bio":"刘氏生阁元、闲元、甲元三子。刘氏去世后，养奇公经媒人介绍续娶薛村薛氏。","tomb":"原与刘氏、薛氏合葬于霞街白鸠岭。清光绪年间迁葬芦荻竹村旁，坐甲向庚，两位祖婆合葬于其墓前。","pages":[27,28]},{"id":"林阁元","name":"林阁元","era":"霞街","gen":14,"father":"林养奇","bio":"母为塘交郭屋村刘氏。","pages":[28]},{"era":"霞街","name":"林闲元","local":true,"id":"林闲元","father":"林养奇","gen":14,"title":"林村开村太始祖","alias":"字笃生，号因之，谥坦义","life":"明万历丁巳年（1617年）九月二十九日生","wife":"博茂陈氏（谥淑娴），续娶泗岸陈氏（谥恭爱）。","bio":"养奇公次子，母为塘交郭屋村刘氏。原居吴阳霞街，曾任训导。清顺治年间，受聘到黄坡薛村教私塾，携子在此安家。后人尊为林村开村太始祖。","tomb":"与两位陈氏合葬于霞街白鸠岭。","pages":[32,28,29,31]},{"id":"林甲元","name":"林甲元","era":"霞街","gen":14,"father":"林养奇","bio":"母为塘交郭屋村刘氏。","pages":[28]},{"era":"霞街","name":"林巨望","local":true,"id":"林巨望","father":"林闲元","gen":15,"bio":"闲元公长子，母为博茂陈氏。","pages":[32]},{"era":"霞街","name":"林巨钦","local":true,"id":"林巨钦","father":"林闲元","gen":15,"bio":"闲元公次子，母为博茂陈氏。","pages":[32]},{"era":"霞街","name":"林巨高","local":true,"id":"林巨高","father":"林闲元","gen":15,"title":"林村开村始祖","alias":"字仁生，号静如","life":"谱载清康熙癸亥年（1683年）三月十三日生，年份待考","wife":"陇西郡李氏，谥俭慈。","bio":"闲元公第三子，母为博茂陈氏。与林巨成同居林村，二人同为开村始祖。孙林春芬一支迁居成秀村。","tomb":"与李氏合葬于林村旧岭。","note":"谱称巨高为巨成之兄，但所记生年晚了二十四年。正文作“仁生”，同页碑文作“仁山”，两处均待核。","pages":[33,31,32,34,35]},{"era":"霞街","name":"林巨成","local":true,"id":"林巨成","father":"林闲元","gen":15,"title":"林村开村始祖","alias":"字酉生，谥逸雅","life":"清顺治己亥年（1659年）二月二十六日生","wife":"中街梁氏（谥庄良）生子骝、子驯，后续娶古氏（谥慈睦）、李氏（谥淑慎）。","bio":"闲元公第四子，母为博茂陈氏。清康熙年间定居薛村。两子在林村分为长房和乐祖、次房劲朗祖。","tomb":"与三位祖婆合葬于林村旧岭，坐子向午。1893年四月十二日重修。","note":"与兄巨高所载生年和长幼不合。简介称“号逸雅”，这里依本传记作谥。","pages":[34,29,31,32,33]},{"era":"霞街","name":"林巨章","local":true,"id":"林巨章","father":"林闲元","gen":15,"bio":"据本传，生于博茂陈氏去世后、闲元公续娶泗岸陈氏之前。","pages":[32]},{"era":"霞街","name":"林子骙","local":true,"id":"林子骙","father":"林巨高","gen":16,"title":"卓轩公","alias":"字植万，号卓轩","wife":"庐江郡何氏，谥勤俭。","bio":"巨高公之子，母为李氏。何氏生五子，长子春芬一支迁居吴阳海山成秀村。","tomb":"与何氏合葬于林村旧岭。","pages":[35,33,31]},{"era":"霞街","name":"林子骝","local":true,"id":"林子骝","father":"林巨成","gen":16,"title":"长房和乐祖","alias":"字扶万，号松轩，谥和乐","life":"谱载清康熙年间（1689年）七月初三日生","wife":"塘口村李氏，谥勤朴。","bio":"巨成公长子，母为中街梁氏。五子分立五房，二房俗称牛头房，五房俗称深水房。","tomb":"葬于林村旧岭，巨成公墓右下方。李氏葬于林村新岭，坐东向西。","note":"原载“乙巳年（1689年）”。若按1689年，应为康熙己巳年。确切生年有待查证。","pages":[36,34]},{"era":"霞街","name":"林子驯","local":true,"id":"林子驯","father":"林巨成","gen":16,"title":"次房劲朗祖","alias":"字健万，号文轩，谥劲朗","life":"清康熙丙子年（1696年）五月二十日生","wife":"乾塘村陈氏（谥肃俭）生春著、宗辉。续娶双牌村李氏（谥端爱），生国辉、道辉、翰辉。","bio":"巨成公次子，母为中街梁氏。五子分立五房，二房俗称田螺房，四房俗称肥坉房。","tomb":"与陈氏合葬于林村旧岭，巨成公墓左下方。李氏葬于油行果起岭。","pages":[37,34]},{"era":"霞街","name":"林春芬","local":true,"id":"林春芬","father":"林子骙","gen":17,"title":"迁居成秀村","bio":"母为何氏。约于清乾隆年间由林村迁往今吴阳海山成秀村。","pages":[31,35]},{"era":"霞街","name":"林春苑","local":true,"id":"林春苑","father":"林子骙","gen":17,"pages":[35]},{"era":"霞街","name":"林春苪","local":true,"id":"林春苪","father":"林子骙","gen":17,"pages":[35]},{"era":"霞街","name":"林春兰","local":true,"id":"林春兰","father":"林子骙","gen":17,"pages":[35]},{"era":"霞街","name":"林春菁","local":true,"id":"林春菁","father":"林子骙","gen":17,"alias":"谥良直","bio":"子骙公第五子，巨高公之孙，母为何氏。","wife":"先娶翟氏，续娶叶氏。叶氏生岩起。","pages":[38,35,33]},{"era":"霞街","name":"林春芝","local":true,"id":"林春芝","father":"林子骝","gen":17,"title":"和乐祖长房始祖","alias":"谥醇厚","wife":"李氏，谥勤俭。","bio":"弟春志的次子振发入嗣。振发裔孙树贤后来出嗣田螺房壮霞，后裔遂归田螺房。","pages":[39,36,43]},{"era":"霞街","name":"林春蓉","local":true,"id":"林春蓉","father":"林子骝","gen":17,"title":"和乐祖二房 · 牛头房","alias":"谥简直","wife":"黎氏（谥和顺）、周氏（谥慈良），周氏生振英。","bio":"子骝公次子。墓地形似牛头，俗称“牛头坟”，和乐祖二房也因此得名“牛头房”。","tomb":"葬于等洒村边岭、鉴西江溪流西侧，2022至2023年重修。黎氏、周氏合葬于塘缀那园村边岭，2022年重修。","pages":[40,36]},{"era":"霞街","name":"林春蕙","local":true,"id":"林春蕙","father":"林子骝","gen":17,"title":"和乐祖三房始祖","bio":"子骝公第三子，青年时外出，此后下落不明。","pages":[41,36]},{"era":"霞街","name":"林春芸","local":true,"id":"林春芸","father":"林子骝","gen":17,"title":"和乐祖四房始祖","alias":"谥良善","wife":"陇西郡李氏，谥俭约。","bio":"弟春志的第三子振起入嗣。振起的后裔后来全部回归春志深水房。","pages":[42,36,43]},{"era":"霞街","name":"林春志","local":true,"id":"林春志","father":"林子骝","gen":17,"title":"和乐祖五房 · 深水房","alias":"谥劳储","wife":"龙氏（谥慈爱）、李氏（谥柔俭），共生五子。","bio":"子骝公第五子。次子振发出嗣春芝，三子振起出嗣春芸，五子振纯迁回霞街。","pages":[43,36,31,39,42]},{"era":"霞街","name":"林春著","local":true,"id":"林春著","father":"林子驯","gen":17,"title":"劲朗祖长房始祖","alias":"谥端厚","wife":"武陵郡龙氏，谥淑俭。","bio":"子驯公长子，母为乾塘村陈氏。","pages":[44,37]},{"era":"霞街","name":"林宗辉","local":true,"id":"林宗辉","father":"林子驯","gen":17,"title":"劲朗祖二房 · 田螺房","alias":"字得阳，学名其峰，号静菴，谥端实","wife":"黎氏（谥慈俭）、冼氏（谥柔俭），冼氏生振海。","bio":"子驯公次子，母为乾塘村陈氏。少年通过童试，入高州府吴川县学，成为庠生，俗称秀才。","pages":[45,37,39]},{"era":"霞街","name":"林国辉","local":true,"id":"林国辉","father":"林子驯","gen":17,"title":"劲朗祖三房始祖","alias":"谥刚朴","wife":"陇西郡李氏，谥慈睦。","bio":"子驯公第三子，母为双牌村李氏。","pages":[46,37]},{"era":"霞街","name":"林道辉","local":true,"id":"林道辉","father":"林子驯","gen":17,"title":"劲朗祖四房 · 肥坉房","alias":"号肃菴，谥勇义","wife":"齐郡宁氏，谥淑俭。","bio":"子驯公第四子，母为双牌村李氏。","pages":[47,37]},{"era":"霞街","name":"林翰辉","local":true,"id":"林翰辉","father":"林子驯","gen":17,"title":"劲朗祖五房始祖","alias":"号实菴，谥谨厚","wife":"马兆村冼氏，谥孝静。","bio":"子驯公第五子，母为双牌村李氏。少年时由吴川县学选拔，进入国子监学习，成为国学生。","tomb":"与冼氏合葬于梅菉大塘边菜园。谱载旧墓在县府重建时被推平，准确墓址已不可考。","pages":[48,37]},{"era":"霞街","name":"林岩起","local":true,"id":"林岩起","father":"林春菁","gen":18,"pages":[38]},{"era":"霞街","name":"林振英","local":true,"id":"林振英","father":"林春蓉","gen":18,"pages":[40]},{"era":"霞街","name":"林振淮","local":true,"id":"林振淮","father":"林春志","gen":18,"pages":[43]},{"era":"霞街","name":"林振发","local":true,"id":"林振发","father":"林春志","gen":18,"adopt":"林春芝","bio":"春志公次子，出嗣春芝公。裔孙树贤一支后来归入田螺房。","pages":[43,39]},{"era":"霞街","name":"林振起","local":true,"id":"林振起","father":"林春志","gen":18,"adopt":"林春芸","bio":"春志公第三子，出嗣春芸公。后裔全部回归深水房。","pages":[43,42]},{"era":"霞街","name":"林振昇","local":true,"id":"林振昇","father":"林春志","gen":18,"pages":[43]},{"era":"霞街","name":"林振纯","local":true,"id":"林振纯","father":"林春志","gen":18,"title":"迁回霞街","bio":"春志公第五子，约于清嘉庆年间从林村迁回霞街，后裔在霞街定居。","pages":[31,43]},{"era":"霞街","name":"林振华","local":true,"id":"林振华","father":"林春著","gen":18,"pages":[44]},{"era":"霞街","name":"林振海","local":true,"id":"林振海","father":"林宗辉","gen":18,"pages":[45]},{"era":"霞街","name":"林振兴","local":true,"id":"林振兴","father":"林国辉","gen":18,"pages":[46]},{"era":"霞街","name":"林振荣","local":true,"id":"林振荣","father":"林国辉","gen":18,"pages":[46]},{"era":"霞街","name":"林振罔","local":true,"id":"林振罔","father":"林国辉","gen":18,"pages":[46]},{"era":"霞街","name":"林振瑞","local":true,"id":"林振瑞","father":"林国辉","gen":18,"pages":[46]},{"era":"霞街","name":"林振文","local":true,"id":"林振文","father":"林道辉","gen":18,"pages":[47]},{"era":"霞街","name":"林振畅","local":true,"id":"林振畅","father":"林道辉","gen":18,"pages":[47]},{"era":"霞街","name":"林振廷","local":true,"id":"林振廷","father":"林道辉","gen":18,"pages":[47]},{"era":"霞街","name":"林振隆","local":true,"id":"林振隆","father":"林道辉","gen":18,"pages":[47]},{"era":"霞街","name":"林振芳","local":true,"id":"林振芳","father":"林道辉","gen":18,"pages":[47]},{"era":"霞街","name":"林振冈","local":true,"id":"林振冈","father":"林道辉","gen":18,"pages":[47]},{"era":"霞街","name":"林振楷","local":true,"id":"林振楷","father":"林翰辉","gen":18,"pages":[48]},{"era":"霞街","name":"林振模","local":true,"id":"林振模","father":"林翰辉","gen":18,"pages":[48]},{"era":"霞街","name":"林振基","local":true,"id":"林振基","father":"林翰辉","gen":18,"pages":[48]},{"era":"霞街","name":"林振邦","local":true,"id":"林振邦","father":"林翰辉","gen":18,"pages":[48]},{"era":"霞街","name":"林壮霞","local":true,"id":"林壮霞","ancestor":"林宗辉","gen":20,"title":"田螺房","bio":"田螺房二十世。振发公裔孙树贤入嗣。谱未列壮霞的父名。","pages":[39]},{"era":"霞街","name":"林树贤","local":true,"id":"林树贤","ancestor":"林振发","adopt":"林壮霞","gen":21,"bio":"振发公裔孙，出嗣劲朗祖田螺房的壮霞公，后裔归入田螺房。原谱未列中间两代姓名。","pages":[39]}],"village":{"sections":[{"title":"祠堂前的林村民校","text":"林村和薛村从前合办私塾。20世纪60年代，林村建起砖瓦祠堂。到了70年代，村里在祠堂前盖了两间厢房和一栋两层教学楼，办起林村民校。孩子们在这里念小学、读初中，大人也曾来上夜校。教学楼前有一块泥地篮球场、一张水泥乒乓球台，还有一个跳高跳远用的沙池。1982年起，民校只招一、二年级学生。进入21世纪后，这两个年级也陆续停招。","source":"简介第1页·学校教育、宗祠境分堂会"},{"title":"从霞街来，到薛村教书","text":"据族谱，清顺治年间，吴川吴阳霞街的林闲元应聘到黄坡薛村教私塾，在这里安家，后人尊他为开村太始祖。他的儿子林巨高、林巨成同居此地，共为开村始祖。乾隆年间，林巨高的孙子林春芬迁往吴阳海山成秀村。嘉庆年间，深水房林春志的儿子林振纯迁回霞街。","source":"简介第1页·开村时间、开村太始祖、开村始祖，族谱第29、31—35、43页"},{"title":"信封上的村名","text":"林村在广东省吴川市黄坡镇，过去属薛村。据村里记载，20世纪70年代，寄给林姓村民的信件和电报常在转交时耽搁。黄坡邮递员提议，林姓村民住的地方便叫“林村”，信件可以直接送到。村民向黄坡公社申报，获准后便以“林村”为村名。","source":"简介第1页·村名历史"},{"title":"从旧水井到新村","text":"早年，村民在上园岭脚到旧水井一带盖泥砖茅房。晚清至民国，住户渐渐迁到今天的旧村。20世纪80年代起，村民陆续到新村建楼。2008年起，村里又修了环村路、灯光球场和文化广场。据2025年重修族谱统计，林村有户籍人口1100多人，另有户籍外迁人口200多人，合计1300多人。","source":"简介第1页·村居变迁、现有人口，族谱第31页"},{"title":"铁炉与香桶","text":"林村人世代种水稻、番薯，也曾打铁、做香。打铁最兴旺时，村里有几十架铁炉，近两百人打制锄头、镰刀、船钉等物。有人挑着工具，步行到霞山谋生。20世纪60年代，村里的妇女从外地学来做香的手艺。起先一支支用手搓，后来改用木桶一桶桶摇，兴盛时几乎家家做香。","source":"简介第1页·经济发展"},{"title":"过新江，去南股涌","text":"20世纪70年代，为了排洪，当地裁弯取直，开挖新江。南股涌成了孤岛，村民靠一座机耕桥过江种田。2016年夏，一场暴雨冲垮了旧桥。2021年，新江桥重建。第二年，村里把通往桥头的斗渠机耕路铺成水泥路，又修了灌溉水渠和两座泵站。","source":"简介第1页·现有土地、水利交通"},{"title":"供桌前的家常菜","text":"旧时，村民在祠堂里祭拜巨成祖、和乐祖和劲朗祖。家家端来菜肴，家中有多少人丁，就敬上多少碗。到了农历正月，广福堂的菩萨出游，群武馆弟子随队表演拳脚功夫。2022年，为了兴建新祠堂，村里拆除了连在一起的旧祠堂和林村民校校舍。","source":"简介第1页·宗祠境分堂会、学校教育，族谱第34、36—37页"}],"notes":[{"issue":"开村有两种算法，村名又晚了几百年。","action":"据2025年材料，自林闲元来薛村约380年，自林巨成定居约350年。两数均为估计。20世纪70年代指“林村”得名并独立成村的时间。","source":"简介第1页·开村时间、村名历史，族谱第29—31页"},{"issue":"两份材料所注清代年号的起讫年份有误。","action":"按年号纪年，顺治为1644—1661年，康熙为1662—1722年，乾隆为1736—1795年。迁居事迹只记年间，不据此推定具体年份。","source":"简介第1页·开村时间，族谱第29—31页，参校故宫博物院清帝年表"},{"issue":"林巨成之“逸雅”，简介称号，族谱称谥。","action":"依族谱本传记作“字酉生，谥逸雅”，保留简介异文。原称“到2025年为366周岁”，改为“2025年为诞辰366周年”，以免误作寿数。","source":"简介第1页·开村始祖，族谱第34页"},{"issue":"简介中的个别错字及人口口径易引起误读。","action":"“载止”改为“截至”，“代核实”改为“待核实”，“土地合法土地证”改为“土地证”，“广福堂福萨”改为“广福堂菩萨”。1300多人含已迁出户籍的村民，不能当作常住人口。","source":"简介第1页·现有人口、现有土地、宗祠境分堂会，族谱第31页"},{"issue":"简介未列宅基地总数和耕地、林地面积，涉及土地权属的叙述也未附凭证。","action":"村史只摘录地名、耕作和水利变迁。数量留待补证，权属争议不作结论。","source":"简介第1页·现有土地"}]},"pages":["pages/1.webp","pages/2.webp","pages/3.webp","pages/4.webp","pages/5.webp","pages/6.webp","pages/7.webp","pages/8.webp","pages/9.webp","pages/10.webp","pages/11.webp","pages/12.webp","pages/13.webp","pages/14.webp","pages/15.webp","pages/16.webp","pages/17.webp","pages/18.webp","pages/19.webp","pages/20.webp","pages/21.webp","pages/22.webp","pages/23.webp","pages/24.webp","pages/25.webp","pages/26.webp","pages/27.webp","pages/28.webp","pages/29.webp","pages/30.webp","pages/31.webp","pages/32.webp","pages/33.webp","pages/34.webp","pages/35.webp","pages/36.webp","pages/37.webp","pages/38.webp","pages/39.webp","pages/40.webp","pages/41.webp","pages/42.webp","pages/43.webp","pages/44.webp","pages/45.webp","pages/46.webp","pages/47.webp","pages/48.webp"]};
+const $=s=>document.querySelector(s)
+const byId=new Map(people.map(p=>[p.id,p]))
+const get=id=>byId.get(id)
+const kids=p=>people.filter(q=>q.father===p.id||q.adopt===p.id)
+const han='〇一二三四五六七八九'
+const num=n=>n<10?han[n]:(n>=20?han[Math.floor(n/10)]:'')+'十'+(n%10?han[n%10]:'')
+const gen=p=>p.era+(p.gen?num(p.gen)+'世':'')+(p.local&&p.gen>=15?' · 林村'+num(p.gen-14)+'世':'')
+const link=(id,extra='')=>'<button class="link" data-id="'+id+'">'+get(id).name+(extra?'<i>'+extra+'</i>':'')+'</button>'
+const pg=n=>'<button class="page" data-page="'+n+'">第 '+n+' 页</button>'
+const thumb=(n,label)=>'<button class="thumb" data-page="'+n+'" title="'+label+' · 第'+n+'页"><img loading="lazy" src="'+pages[n-1]+'" alt="'+label+'"></button>'
+const portraits={'比干':[[7,'比干画像'],[8,'有妫氏雕像']],'林坚':[[9,'林坚画像']],'林禄':[[13,'林禄画像']],'林苇':[[17,'林苇画像']],'林永':[[21,'林永画像'],[22,'睦氏画像']]}
+const branches={'林闲元':'开村世系','林子骙':'卓轩公','林子骝':'和乐祖','林子驯':'劲朗祖'}
+const main=$('main'),lookup=$('#lookup'),query=$('#query'),lineage=$('#lineage'),scan=$('#facsimile')
+let current=get('林闲元'),view='tree',historyIds=[]
+const modal=el=>{if(!el.open)el.showModal()}
+function lineOf(p){
+ const line=[]
+ for(let x=p;x;x=get(x.father||x.ancestor))line.push(x)
+ return line
+}
+function branch(p){
+ return lineOf(p).find(x=>branches[x.id])?.id
+}
+function row(title,html){
+ return html?'<dt>'+title+'</dt><dd>'+html+'</dd>':''
+}
+function profile(p){
+ const children=kids(p),later=people.filter(q=>q.ancestor===p.id)
+ const family=row(p.adopt?'生父':'父亲',p.father&&link(p.father))+
+   row('嗣父',p.adopt&&link(p.adopt))+row('远祖',p.ancestor&&link(p.ancestor,'中间缺代'))+
+   row('生卒',p.life)+row('配偶',p.wife)+
+   row('子嗣',children.map(q=>link(q.id,q.adopt===p.id?'入嗣':q.adopt?'出嗣':'')).join(''))+
+   row('后裔',later.map(q=>link(q.id,'隔代')).join(''))+row('墓葬',p.tomb)
+ return '<div class="mark"><span>'+gen(p)+'</span><button class="trace">上溯世系 ↗</button></div>'+
+   '<div class="identity"><h2>'+p.name+'</h2>'+(p.title?'<h3>'+p.title+'</h3>':'')+
+   (p.alias?'<p class="alias">'+p.alias+'</p>':'')+'</div>'+
+   (portraits[p.id]?'<div class="photos">'+portraits[p.id].map(x=>thumb(...x)).join('')+'</div>':'')+
+   (p.bio?'<p>'+p.bio+'</p>':'')+'<dl>'+family+'</dl>'+
+   (p.note?'<div class="remark">'+p.note+'</div>':'')+
+   (!children.length&&!later.length?'<small>本册未续列此人的下一代。</small>':'')+
+   '<div class="src">对照原谱 '+p.pages.map(pg).join('')+'</div>'
+}
+function trace(){
+ const line=lineOf(current)
+ $('#lineTitle').textContent=current.name+' · 上溯世系'
+ $('#lineage .content').innerHTML='<p class="small">由本人向上读，沿本生一系追溯。嗣父另列，缺代处只标明谱载远祖。</p><div class="track">'+
+  line.map(p=>'<button data-id="'+p.id+'"><b>'+p.name+'</b><span>'+gen(p)+'</span><span>'+(p.title||'')+'</span></button>'+
+   (p.adopt?'<div class="small">嗣父　'+link(p.adopt)+'</div>':'')+
+   (p.ancestor?'<div class="jump">中间世次未详，以下接谱载远祖</div>':'')).join('')+'</div>'
+ modal(lineage)
+ $('#lineage .content').scrollTop=0
+}
+function overview(){
+ const groups=['林子骙','林子骝','林子驯'].map(id=>{
+  const parent=get(id)
+  const families=kids(parent).map(p=>{
+   const room=p.title?.split(' · ')[1]||''
+   const names=kids(p).map(c=>link(c.id,c.adopt===p.id?'入嗣':c.adopt?'出嗣':'')).join('')
+   return '<section>'+link(p.id)+'<small>'+room+'</small><div>'+(names||'<small>本册未续列</small>')+'</div></section>'
+  }).join('')
+  return '<div><h3>'+link(id)+parent.title+'</h3>'+families+'</div>'
+ }).join('')
+ $('#overview .content').innerHTML='<div class="origins">'+link('林闲元')+'<span>开村太始祖</span><br>'+kids(get('林闲元')).map(p=>link(p.id)).join('')+'</div>'+
+ '<p class="small">本册续列巨高、巨成两支。巨高生子骙，巨成生子骝、子驯。同一人出嗣、入嗣分别标在两房。</p>'+
+ '<div class="rooms">'+groups+'</div><p class="small">另据原谱第39页，振发裔孙 '+link('林树贤')+' 入嗣田螺房 '+link('林壮霞')+'，中间世次未详。</p>'
+ modal($('#overview'))
+ $('#overview .content').scrollTop=0
+}
+function tree(){
+ const p=current,focus=!kids(p).length&&p.father?get(p.father):p
+ const top=get(focus.father||focus.ancestor),children=kids(focus)
+ const showGrand=children.length<=6&&children.reduce((n,c)=>n+kids(c).length,0)<=6
+ const selected=q=>' data-id="'+q.id+'" aria-current="'+(q===p)+'"'
+ function list(parent,level){
+  const sons=kids(parent)
+  if(!sons.length)return ''
+  if(level>1&&!showGrand)return '<button class="more" data-id="'+parent.id+'">子嗣 '+sons.length+'</button>'
+  return '<ul class="kids">'+sons.map((c,i)=>{
+   const adopted=c.adopt===parent.id
+   const rank=adopted?'入嗣':c.adopt?'出嗣':level===2?'':c.id==='林巨章'||sons.length===1?'子':i===0?'长子':num(i+1)+'子'
+   return '<li'+(adopted?' class="succ"':'')+'><button class="node"'+selected(c)+'><strong>'+c.name+'</strong>'+(rank?'<span>'+rank+'</span>':'')+'</button>'+
+    (level===1?list(c,2):'')+'</li>'
+  }).join('')+'</ul>'
+ }
+ const hasAdoption=children.some(q=>q.adopt||showGrand&&kids(q).some(c=>c.adopt))
+ const hint=hasAdoption?'入嗣另标，点姓名看本生与承嗣关系':children.length?'点姓名查看生平，沿世系上下查阅':'本册未列下一代，可从人物索引继续查阅'
+ const chart=(top?'<button class="up '+(focus.ancestor?'gap':'')+'" data-id="'+top.id+'"><span>↑ '+(focus.ancestor?'远祖':'父亲')+'</span>'+top.name+'</button>':'')+
+   '<button class="root"'+selected(focus)+'><strong>'+focus.name+'</strong><span>'+(focus.title||gen(focus))+'</span></button>'+list(focus,1)+
+   '<button class="tip">查看'+p.name+'的谱载资料 ↓</button><div class="tip">'+hint+'</div>' 
+ main.innerHTML='<div id="tree"><div id="map"><div class="switch"><div class="navBtns">'+
+  Object.entries(branches).map(([id,label])=>'<button data-id="'+id+'" aria-current="'+(id===branch(p))+'">'+label+'</button>').join('')+
+  '</div><div class="row">'+(historyIds.length?'<button class="back" aria-label="返回上一位">‹ <span>返回</span></button>':'')+'<button class="all">各房总览</button></div></div><div class="window"><div class="diagram">'+chart+'</div></div></div>'+
+  '<aside aria-label="人物资料"><div class="person">'+profile(p)+'</div></aside></div>'
+ const pane=$('.window'),active=$('.diagram [aria-current=true]')
+ if(pane.scrollWidth>pane.clientWidth){
+    pane.scrollLeft=active.getBoundingClientRect().left-pane.getBoundingClientRect().left+(active.offsetWidth-pane.clientWidth)/2
+ }
+}
+function render(next){
+ view=next
+ for(const b of document.querySelectorAll('[data-view]'))b.setAttribute('aria-current',b.dataset.view===view)
+ if(view==='tree')tree()
+ else main.innerHTML='<div class="reader">'+({route:journey,village:stories,notes:notes})[view]()+'</div>'
+ main.scrollTop=0
+}
+function choose(id,remember=true){
+ if(remember&&id!==current.id)historyIds.push(current.id)
+ current=get(id)
+ document.querySelector('dialog[open]')?.close()
+ render('tree')
+}
+function search(){
+ const term=query.value.trim().replace(/\s+/g,'')
+ const matches=people.filter(p=>[p.name,p.title,p.alias,p.wife,gen(p),...lineOf(p).map(x=>x.title),get(p.adopt)?.title].some(x=>x&&x.includes(term)))
+ if(!term)matches.sort((a,b)=>Number(!!b.local)-Number(!!a.local))
+ else matches.sort((a,b)=>Number(b.name.includes(term))-Number(a.name.includes(term)))
+ $('#count').textContent=matches.length?(term?'找到 '+matches.length+' 条记录':'共 '+people.length+' 条人物记录，林村世系在前'):'本册未见匹配记录。试试单个字、字号或房名。'
+ $('.results').innerHTML=matches.map(p=>'<button data-id="'+p.id+'"><b>'+p.name+'</b><span>'+gen(p)+'</span><em>'+(p.title||branches[branch(p)]||'')+'</em></button>').join('')
+ $('#lookup .content').scrollTop=0
+}
+query.oninput=search
+$('.find').onclick=()=>{query.value='';search();modal(lookup);query.focus()}
+query.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)$('.results button')?.click()}
+const milestones=[
+ ['长林世系','长林 · 清河 · 博陵','据谱中受姓传说，比干之子泉生于长林，后受姓林，名坚。谱载食邑清河，又有封于博陵之说。两地的迁封年份前后抵牾，暂不排定年份。',['比干','林坚'],9,6],
+ ['春秋时期','齐鲁博邑','谱载林放一支从河北一带迁往齐鲁。究竟是林放本人还是父辈迁居，正文没有定论。',['林放'],0,10],
+ ['东晋太宁三年 · 325年','下邳 · 建邺 · 晋安','林禄辗转下邳、建邺，后奉命镇守晋安郡，举家入闽。族谱从林禄起另计晋安世次。',['林禄'],13,12],
+ ['隋唐至北宋','福州至莆田','隋开皇年间，林茂迁居莆田尊贤里北螺村。至唐代，林披九子分任刺史，族中遂有“九牧林”之称。北宋又有上林、中林、下林的记载。',['林茂','林披','林苇','林矩','林伯材','林国华','林兑'],17,18],
+ ['南宋绍熙年间 · 1190至1194年','莆田 · 儋州 · 霞街','林永从莆田到海南任职，任满后携家渡海，在吴川吴阳霞街定居。至霞街五世，林成甫之子芳远、明远、仕远分为三房，林村一支从二房清泉祖林明远传下。',['林永','林屏山','林成甫','林明远'],21,20],
+ ['清顺治至康熙年间','霞街至薛村','养奇公续娶薛村薛氏，与薛村结下姻亲。其子闲元应聘前往教书，携子在这里居住。巨高、巨成同为开村始祖，族谱从这一辈计林村一世。',['林养奇','林闲元','林巨高','林巨成'],0,32],
+ ['清乾隆、嘉庆年间','迁成秀 · 回霞街','乾隆年间，卓轩公之子春芬迁往吴阳海山成秀村。嘉庆年间，深水房振纯迁回霞街。',['林春芬','林振纯'],0,31]
+]
+function journey(){
+ return '<h2>从长林到林村</h2><p class="lead">据重修谱第 5 至 32 页摘编。早期记述依家谱传说，迁徙次序不代表逐代父子关系。</p><div class="src">原谱迁移路线图 '+pg(29)+pg(30)+'</div><div class="trail">'+
+ milestones.map(([time,title,body,ids,img,n])=>'<section>'+(img?thumb(img,title):'')+'<small>'+time+'</small><h3>'+title+'</h3><p>'+body+'</p>'+ids.map(id=>link(id)).join('')+pg(n)+'</section>').join('')+'</div>'
+}
+function stories(){
+ return '<div class="front"><h2>林村旧事</h2><p class="lead">广东吴川 · 黄坡镇林村</p></div><div class="essay">'+village.sections.map(s=>'<section><h3>'+s.title+'</h3><p>'+s.text+'</p><small>'+s.source+'</small></section>').join('')+'</div>'
+}
+const fixes=[
+ ['霞街三房的父辈','第24页误将林芳远、林仕远列作清泉祖的儿子。第23页明载三人同辈，父为林成甫。芳远为长子，明远为次子，仕远为三子。',[23,24]],
+ ['吉村公的婚配','第26页林栋传中“林坦娶莫氏”校为“林栋娶莫氏”。同页载林坦娶蔡氏，其长子林栋，林季南又为林栋第三子。',[26]],
+ ['劲朗祖的婚配','第37页“子骝公先娶乾塘村陈氏”校为“子驯公先娶乾塘村陈氏”。据同页子嗣、墓葬及第36页和乐祖本传，林子骝娶塘口村李氏。',[36,37]],
+ ['春菁公的父亲','第38页“伯祖巨高公五子”校为“子骙公第五子”。第33、35页明确记载巨高生子骙，子骙与何氏生五子，春菁居末。',[33,35,38]],
+ ['入闽、入莆的年代','据本传，林禄奉命镇守晋安，身后追封晋安郡王。第11页“晋代林茂”与本传不合，入莆事记在隋开皇年间。',[11,12,14]],
+ ['九牧兄弟的称谓','九子分属郑、陈、朱三位夫人。第16页林苇的“八位胞弟”改称“八位弟弟”，“则莆田”改为“即莆田”。',[15,16]],
+ ['跨公元纪年的年差','公元前1028年至公元2025年没有公元零年，相隔约3052年。受姓故事属谱传，取约数，不据此推定确切纪年。',[6]]
+]
+const questions=[
+ ['巨高、巨成的生年与长幼','第31至34页记巨高为兄、巨成为弟，但生年分别为1683和1659，兄长反晚生24年。暂依谱载排行，生年照录存疑。巨高字“仁生”，同页录碑作“仁山”，宜对照原碑。',[31,32,33,34]],
+ ['和乐祖生年的干支','原记“康熙乙巳年（1689年）”。1689年为己巳，康熙乙巳为1665年。年份与干支不能并立，仅校明对应关系，生年留待核实。',[36]],
+ ['清河与博陵','图文先记约公元前1010年封清河，后记约公元前1020年改封博陵，纪年先后相反。暂存两地，不将年份互换。林放一支迁齐鲁，迁者也可能是父辈。',[10,29,30]],
+ ['淡菴公的生卒与享年','林澄约生于元末，谱载永乐年间病故、享年八十八，长子林昱又生于1415年。年代相距较远，保留原说，未倒推确切生年。',[25,26]],
+ ['州名与用字','林迈任职地原作“累州”，待查。林春苪、林振昇、林振罔、林振冈与肥坉房的用字照录。两位林栋和两位林晔分别按世系、世次区分。',[15,16,23,25,26,35,43,46,47]]
+]
+function notes(){
+ const list=items=>items.map(([title,text,nums])=>'<section><h4>'+title+'</h4><p>'+text+'</p>'+nums.map(pg).join('')+'</section>').join('')
+ return '<h2>校勘与凡例</h2><p class="lead">据《林村族谱（重修版）》与《林村简介》整理。页码从封面算起。校订只用于整理本，影印页照旧。</p><div class="notes"><h3>如何读这部谱</h3>'+
+ '<p>第31页说林村已历十七代，本册只详录至林村三世，另有下一代子嗣及少数后裔。这里收录 '+people.length+' 条人物记录，配偶附在各人传下。未列子嗣仅表示本册未详。林村一世对应霞街十五世，闲元公另尊为开村太始祖。林村四世及其后的世次按霞街世次顺推。年月日沿用谱载，未换算为公历生日。</p>'+
+ '<p>同一人即使出嗣也只建一条记录。生父是本生父亲，嗣父是承继一房的父亲。谱载隔代关系另标远祖和后裔。人物索引可搜房名，原谱页可逐页核对。</p>'+
+ '<h3>据本谱校正</h3>'+list(fixes)+'<h3>留待复核</h3>'+list(questions)+
+ '<h3>村史校记</h3>'+village.notes.map(s=>'<section><h4>'+s.issue+'</h4><p>'+s.action+'</p><small>'+s.source+'</small></section>').join('')+
+ '<section><h4>纪年参校</h4><p>故宫博物院《<a href="https://www.dpm.org.cn/court/lineage/226262.html" target="_blank" rel="noreferrer">顺治皇帝</a>》《<a href="https://www.dpm.org.cn/court/lineage/226256.html" target="_blank" rel="noreferrer">康熙皇帝</a>》《<a href="https://www.dpm.org.cn/court/lineage/226263.html" target="_blank" rel="noreferrer">乾隆皇帝</a>》。仅用于核对年号和干支。</p><small>校门插图依林村学校三维复原图绘制，供回忆旧貌。人物图像均取自重修谱。</small></section></div>'
+}
+let page=1
+const pic=$('#picture'),img=$('#picture img'),select=$('#choose')
+pages.forEach((_,i)=>select.add(new Option('第 '+(i+1)+' / '+pages.length+' 页',i+1)))
+function zoom(on){
+ pic.classList.toggle('open',on)
+ $('#zoom').textContent=on?'整页查看':'放大原页'
+ pic.scrollTo(on?(pic.scrollWidth-pic.clientWidth)/2:0,0)
+}
+function source(n){
+ page=n
+ img.src=pages[n-1];img.alt='林氏族谱原页 '+n;img.className=n===30?'mapPage':''
+ select.value=n
+ $('#prev').disabled=n===1
+ $('#next').disabled=n===pages.length
+ modal(scan)
+ zoom(false)
+}
+select.onchange=()=>source(+select.value)
+$('#prev').onclick=()=>source(page-1)
+$('#next').onclick=()=>source(page+1)
+$('#zoom').onclick=img.onclick=()=>zoom(!pic.classList.contains('open'))
+document.onclick=e=>{
+ const btn=e.target.closest('button')
+ if(!btn)return
+ const {id,view,page,close}=btn.dataset
+ if(btn.matches('.tip')||btn.matches('.diagram [aria-current=true]')){$('aside').scrollTop=0;$('aside').scrollIntoView({block:'start'})}
+ else if(id)choose(id)
+ else if(view)render(view)
+ else if(page)source(+page)
+ else if(close!==undefined)btn.closest('dialog').close()
+ else if(btn.matches('.trace'))trace()
+ else if(btn.matches('.all'))overview()
+ else if(btn.matches('.back'))choose(historyIds.pop(),false)
+}
+const leave=$('#leave')
+if(window!==parent){
+ leave.hidden=false
+ leave.onclick=()=>parent.postMessage('lin-book-close','*')
+}
+document.onkeydown=e=>{
+ if(scan.open&&e.target!==select){
+  if(e.key==='ArrowLeft'&&page>1)source(page-1)
+  if(e.key==='ArrowRight'&&page<pages.length)source(page+1)
+ }
+ if(document.querySelector('dialog[open]'))return
+ if(e.key==='Escape'&&!leave.hidden)leave.click()
+ if(e.key==='/'&&!e.ctrlKey&&!e.metaKey){e.preventDefault();$('.find').click()}
+}
+render('tree')
+</script>
+</body></html>
