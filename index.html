@@ -3,234 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="回到广东吴川大院林村，走进记忆中的林村学校、旧祠堂和群武馆。滑动画面环顾四周，点「查族谱」翻阅林氏族谱。">
+<meta name="theme-color" content="#dae7f7">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="回到广东吴川大院林村，走进林村学校、旧祠堂和群武馆，翻阅林氏族谱。">
 <meta property="og:title" content="记忆里的林村｜林村学校 · 旧祠堂 · 群武馆">
-<meta property="og:description" content="回到广东吴川大院林村，走进记忆中的林村学校、旧祠堂和群武馆。滑动画面环顾四周，点「查族谱」翻阅林氏族谱。">
-<meta name="theme-color" content="#292a27">
+<meta property="og:description" content="还记得这三道拱门吗？回学校走一走，去后堂看看醒狮，翻翻林氏族谱。">
+<meta property="og:image" content="https://bert666lin.github.io/lin-cun-school/poster.jpg?v=10">
+<link rel="icon" href="data:,">
 <title>记忆里的林村｜林村学校 · 旧祠堂 · 群武馆</title>
-<meta name="robots" content="noindex,nofollow"><meta property="og:image" content="https://bert666lin.github.io/lin-cun-school/poster.jpg"><link rel="icon" href="data:,"><link rel="preload" href="a/view0.jpg?v=9" as="image"><style>
-*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
-:root{--ink:#fffdf6;--gold:#ffe4b4;--edge:clamp(20px,3.1vw,56px);--foot:clamp(22px,4.6vh,56px);--paper:#f5f1e6;--serif:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif}
-html,body{overscroll-behavior:none}
-body{font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#272922;color:var(--ink);overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:none}
-button{background:none;border:0;color:inherit;font:inherit;cursor:pointer;align-items:center;justify-content:center;display:inline-flex;gap:9px;white-space:nowrap;transition:color .18s,background-color .18s,transform .18s}
-button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-button:active{transform:scale(.96)}
-button[hidden],[hidden]{display:none!important}
-svg{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;width:20px;height:20px;flex-shrink:0}
-#world{display:block;width:100vw;height:100vh;height:100dvh;outline:none;touch-action:none;cursor:grab}
-#world:active{cursor:grabbing}
-.shade,.hud,#veil,#boot{position:fixed;inset:0;pointer-events:none;transition:opacity .34s}
-.shade{background:linear-gradient(166deg,#0d181e8c,transparent 26%),linear-gradient(198deg,#15232c49,transparent 25%),linear-gradient(0deg,#0c1115a8,transparent 24%)}
-.hud>*{pointer-events:auto}
-#veil{background:#181b1b;opacity:0;z-index:2}
-#boot{display:grid;place-items:center;background:#2a302c;font:20px var(--serif);letter-spacing:.2em;z-index:4}
-header{position:absolute;left:max(var(--edge),env(safe-area-inset-left));top:calc(env(safe-area-inset-top) + var(--edge) * .79);text-shadow:0 2px 9px #0d151ba8;pointer-events:none!important}
-h1{font:bold clamp(32px,3.05vw,52px)/1.16 var(--serif);letter-spacing:.105em;display:flex;align-items:center}
-.seal{display:inline-flex;justify-content:center;align-items:center;font:bold 13px/1.04 var(--serif);border:1px solid #f5d8bd87;text-shadow:none;transform:rotate(-3deg);background:#a83625e8;border-radius:4px;letter-spacing:0;margin-left:8px;width:22px;height:36px;box-shadow:0 1px 7px #40262422}
-.subtitle{font:normal 14px/1.5 -apple-system,"PingFang SC",sans-serif;letter-spacing:.105em;margin-top:7px;color:#fffbf2}
-.visits{display:flex;gap:inherit}
-#quickBook{background:#173b34ec;color:#fff0cb;border-color:#dfc596ad}
-.tools{display:flex;gap:10px;position:absolute;right:max(var(--edge),env(safe-area-inset-right));top:calc(env(safe-area-inset-top) + var(--edge)*.86)}
-.glass{background:#161e20a1;border:1px solid #ffffff39;box-shadow:0 4px 20px #14181713;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-.round,.pill{height:43px;border-radius:40px}
-.round{width:43px}
-.pill{padding:0 19px;font-size:13.5px;letter-spacing:.055em}
-.pill[aria-pressed=true]{color:#292924;background:var(--paper)}
-#dock{position:absolute;bottom:calc(env(safe-area-inset-bottom) + var(--foot));left:50%;transform:translateX(-50%);display:flex;align-items:center;padding:6px;border-radius:22px;background:#192021bc;gap:2px}
-#dock button{min-width:clamp(68px,5.76vw,94px);flex-direction:column;gap:4px;border-radius:16px;padding:9px 10px 7px;color:#fffef5da;font-size:13px;letter-spacing:.075em}
-#dock button svg{width:26px;height:26px;stroke-width:1.42}
-#dock button[aria-current=true]{background:var(--paper);color:#3b3427;box-shadow:0 1px 10px #10131223;font-weight:600}
-#dock i{margin:0 6px;height:31px;width:1px;background:#ffffff33}
-#tour{letter-spacing:.055em;margin-right:5px}
-#tour svg{height:17px;width:17px}
-#tip,#progress{position:absolute;bottom:calc(env(safe-area-inset-bottom) + var(--foot) + 97px);left:50%;transform:translateX(-50%);color:#fffefa;font-size:12.5px;display:flex;align-items:center;justify-content:center;gap:12px;letter-spacing:.045em;text-shadow:0 1px 5px #1119;transition:opacity .35s;white-space:nowrap}
-#tip{background:#13191782;padding:7px 15px;border-radius:50px;pointer-events:none}
-#tip span,#tip b{display:flex;align-items:center;gap:6px;font-weight:400}
-#tip i{height:12px;width:1px;background:#ffffff63}
-#tip svg{width:16px;height:16px}
-kbd{font:500 11px -apple-system,sans-serif;border:1px solid #ffffff91;border-radius:4px;padding:1px 4px;letter-spacing:.08em}
-#progress{font-size:13px;background:#111b;padding:9px 17px;border-radius:30px}
-input[type=range]{width:min(30vw,260px);accent-color:var(--paper);cursor:pointer;height:5px}
-#controls{--size:120px;--jump:84px;--run:64px;--gutter:var(--edge);position:absolute;inset:0;bottom:calc(var(--foot) + env(safe-area-inset-bottom));pointer-events:none}
-#stick,#actions{position:absolute;bottom:0;touch-action:none;-webkit-touch-callout:none}
-#stick,#actions button{border-radius:50%;pointer-events:auto;border:1px solid #fffc;box-shadow:0 3px 16px #10202733,inset 0 0 0 4px #ffffff12;background:#141e2387;color:#fffdf6;text-shadow:0 1px 4px #151c20a8}
-#stick{display:grid;place-items:center;left:calc(var(--gutter) + env(safe-area-inset-left));width:var(--size);height:var(--size);cursor:move}
-#stick:before{content:"";width:60%;height:60%;border:1px solid #ffffff50;position:absolute;border-radius:50%}
-#stick svg{position:absolute;width:91%;height:91%;stroke-width:.55;fill:currentColor;opacity:.92}
-#stick i{display:block;width:40%;height:40%;border-radius:50%;border:1px solid #fffefa;background:linear-gradient(#fffcf3ee,#f5f1e6b8);box-shadow:0 2px 8px #14233342}
-#stick.active i{background:var(--paper)}
-#actions{display:flex;gap:14px;align-items:flex-end;right:calc(var(--gutter) + env(safe-area-inset-right))}
-#actions button{flex-direction:column;gap:2px;line-height:1.25;letter-spacing:.06em;font-size:12px;font-weight:600;touch-action:none}
-#actions svg{width:25px;height:25px;stroke-width:1.8}
-#actions #jump{width:var(--jump);height:var(--jump);margin-bottom:calc((var(--size) - var(--jump)) * .5);font-size:14px;border:2px solid #fff6dccc;background:#2b3134b8}
-#jump svg{width:31px;height:31px;stroke-width:2.1}
-#actions #run{width:var(--run);height:var(--run)}
-#actions #run[aria-pressed=true],#actions #jump.air,#actions button:active{background:var(--gold);border-color:#fff2d7;color:#3e3526;text-shadow:none;box-shadow:0 0 0 4px #ffe4b445}
-#jump.air svg{transform:translateY(-2px)}
-#clean{display:none;position:fixed;right:var(--edge);bottom:calc(var(--foot) + env(safe-area-inset-bottom));opacity:.48}
-.clear .hud,.clear .shade{opacity:0;visibility:hidden}
-.clear #clean{display:flex}
-#genealogy{position:absolute;transform:translate(-50%,calc(-100% - 28px));height:48px;gap:11px;font:600 18px var(--serif);letter-spacing:.08em;color:#fff2ce;background:#173a34f7;border:1px solid #f1d098;border-radius:5px;box-shadow:inset 0 0 0 3px #173a34,inset 0 0 0 4px #c9ab74,0 4px 15px #0005;padding:0 17px;touch-action:manipulation}
-#genealogy i,#quickBook i{width:15px;height:20px;border:1.4px solid #f5dfaa;border-radius:2px;background:linear-gradient(to right,transparent 72%,#e4c791 72% 79%,transparent 79%);position:relative}
-#genealogy i:before,#quickBook i:before{content:"";position:absolute;background:#eed6a6;top:2px;left:2px;width:3px;height:9px}
-#genealogy:before,#genealogy:after{position:absolute;content:"";top:100%;left:50%;height:28px;width:1px;background:#f0cc86}
-#genealogy:after{top:calc(100% + 24px);width:8px;height:8px;border-radius:50%;transform:translateX(-45%);background:#ffeaba;box-shadow:0 0 0 4px #fdda825c,0 0 16px #ffc768}
-#quickBook:hover,#quickBook:focus-visible,#genealogy:hover,#genealogy:focus-visible{background:#235348}
-#reader{width:min(96vw,1580px);max-width:none;height:94vh;height:94dvh;max-height:none;overflow:hidden;padding:0;border-radius:9px;touch-action:auto}
-#reader iframe{display:block;width:100%;height:100%;border:0}
-@media(max-width:960px),(max-height:580px){
- #reader{width:100vw;height:100vh;height:100dvh;border-radius:0}
- #genealogy{height:44px;font-size:16px;padding-inline:13px;gap:8px}
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#faf3e5;color:#122f31;text-align:center;font-family:'Songti SC',STSong,'Noto Serif CJK SC',SimSun,serif}
+main{min-height:100vh;min-height:100svh;position:relative;display:flex;align-items:center;justify-content:space-between;flex-direction:column;isolation:isolate;overflow:hidden;background:linear-gradient(#d6e4f8,#d3e4f9 30%,#f9eed9 67%,#fcf5e8);padding:calc(8vh + env(safe-area-inset-top)) 0 calc(8vh + env(safe-area-inset-bottom))}
+figure{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:min(100%,85vh);z-index:-1}
+figure:after{content:'';position:absolute;inset:0;background:linear-gradient(#d5e4f8,transparent 17%,transparent 79%,#fbf2e2)}
+img{display:block;width:100%;height:auto}
+h1{display:flex;align-items:center;justify-content:center;font-size:clamp(32px,min(11vw,7vh),82px);font-weight:800;line-height:1.3;letter-spacing:.065em}
+b{display:inline-block;color:#fff4d4;background:#a03524;font-size:.34em;line-height:1.1;letter-spacing:0;padding:.32em .23em;transform:rotate(-4deg);border-radius:3px;border:1px solid #a03524;box-shadow:inset 0 0 0 1px #f8cda6;margin-left:.43em}
+small{display:flex;align-items:center;justify-content:center;gap:.85em;font-weight:600;letter-spacing:.09em;font-size:clamp(14px,min(4vw,2.6vh),26px);margin-top:.8em}
+small:before,small:after{content:"";width:1.65em;height:1px;background:#183d3a70}
+nav{width:min(79%,375px);display:grid;gap:clamp(12px,2vh,21px);margin-top:43vh}
+a{display:flex;align-items:center;justify-content:center;gap:.62em;height:clamp(55px,8vh,74px);padding:0 1.3em;border-radius:10px;box-shadow:0 5px 13px #47240926,inset 0 0 0 1px #fff4;outline:1px solid #ffedba70;outline-offset:-5px;background:#a53822;color:#fff9e8;text-decoration:none;font:600 clamp(19px,min(5.3vw,2.9vh),25px)/1.2 -apple-system,'PingFang SC','Microsoft Yahei',sans-serif;letter-spacing:.085em;white-space:nowrap;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+a+a{background:#144b43}
+svg{width:1.38em;height:1.38em;fill:none;stroke:#fff0c9;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+a:after{content:"";width:.36em;height:.36em;border:solid #ffeac2;border-width:2px 2px 0 0;transform:rotate(45deg);margin-left:.34em}
+a:active{transform:scale(.98)}
+a:hover{filter:brightness(1.1)}
+a:focus-visible{outline:3px solid #763c0d;outline-offset:4px}
+@media(min-aspect-ratio:3/5) and (orientation:portrait){
+ main{padding:6vh 0 calc(6vh + env(safe-area-inset-bottom))}
+ figure{top:48%;width:min(100%,95vh)}
+ nav{width:min(92%,670px);display:flex;justify-content:center;gap:2.5vw}
+ a{flex:1;gap:.46em;padding:0 .62em;font-size:min(3.95vw,2.8vh);height:clamp(52px,8.5vh,78px)}
+ a:after{margin-left:0}
 }
-dialog:not([open]){display:none}
-dialog{position:fixed;inset:0;z-index:5;max-height:90vh;overflow:auto;background:var(--paper);color:#302e28;border:0;border-radius:22px;padding:31px;width:min(420px,92vw);margin:auto;box-shadow:0 8px 60px #07090933;max-height:92dvh;touch-action:pan-y}
-dialog::backdrop{background:#0b101662;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-h2{font:600 25px/1.4 var(--serif);letter-spacing:.07em;margin-bottom:21px}
-dialog .round{position:absolute;right:18px;top:18px}
-dl{font-size:14px;line-height:1.8;display:grid;grid-template-columns:4.9em auto;gap:11px}
-dt{font-weight:600}
-dd{color:#53524b}
-dialog p{border-top:1px solid #18161122;margin-top:21px;padding-top:16px;font-size:12px;line-height:1.85;color:#69665c}
-@media(hover:hover){
- .tools button:hover,#tour:hover,#clean:hover{background:#272b29de;color:white;opacity:1}
- #dock button:hover:not([aria-current=true]){background:#ffffff22;color:#fff}
+@media(orientation:landscape){
+ main{--photo:clamp(56%,80vh,61%);padding:6vh 0;width:100%;padding-right:var(--photo);justify-content:center;background:#fbf4e7}
+ figure{inset:0 0 0 auto;width:var(--photo);transform:none;overflow:hidden;display:flex;align-items:center;background:linear-gradient(#c6dafa 32%,#ac9e87 72%)}
+ figure:after{background:linear-gradient(90deg,#fbf4e7,transparent 4%)}
+ img{max-height:100%;object-fit:cover;object-position:50% 54%}
+ h1{font-size:min(5.05vw,9vh)}
+ small{font-size:min(1.85vw,3.2vh)}
+ nav{margin-top:9vh;width:min(73%,370px)}
+ a{height:clamp(47px,10vh,75px);font-size:clamp(15px,min(2.25vw,4.5vh),25px);padding:0 .55em}
 }
-.mobile{display:none!important}
-@media(pointer:coarse),(any-pointer:coarse){
- .desktop{display:none!important}
- .mobile{display:flex!important}
-}
-@media(max-width:960px){
- :root{--edge:18px;--foot:16px}
- .tools{gap:7px}
- #dock button{min-width:57px;padding-inline:6px}
- #controls{--size:106px;--jump:74px;--run:58px}
- #actions{gap:10px}
-}
-@media(max-width:820px),(max-height:530px){
- :root{--edge:16px;--foot:14px}
- h1{font-size:clamp(20px,5.9vw,26px);letter-spacing:.04em}.seal{font-size:10px;width:17px;height:27px;margin-left:4px}
- .subtitle{font-size:11px;margin-top:4px;letter-spacing:.04em}
- .tools{gap:6px}.round{width:38px;height:38px}.pill{padding:0 12px;height:38px;font-size:12px;gap:6px}
- .tools svg{width:17px;height:17px}
- #dock{width:min(94vw,418px);justify-content:space-between;gap:1px;padding:5px;border-radius:19px}
- #dock button{min-width:0;flex:1;padding:7px 0 5px;gap:3px;font-size:12px;border-radius:14px}
- #dock button svg{width:23px;height:23px}
- #dock i{margin:0 3px}
- #tip,#progress{bottom:calc(env(safe-area-inset-bottom) + var(--foot) + 78px);font-size:11px;gap:9px}
- #controls{--size:104px;--jump:74px;--run:56px;--gutter:clamp(20px,6vw,40px);bottom:calc(env(safe-area-inset-bottom) + var(--foot) + 117px)}
- #actions #jump{font-size:13px}
- #run svg{width:22px;height:22px}
- #jump svg{width:28px;height:28px}
-}
-@media(max-width:690px){
- .visits{position:absolute;top:calc(100% + 14px);right:0;width:max-content}
- #tour{margin:0}
- #quickBook i{width:13px;height:17px}
-}
-@media(max-width:355px){
- :root{--edge:11px}
- .tools{gap:4px}.round{width:33px;height:35px}
- h1{font-size:20px}
- .subtitle{font-size:10.5px;letter-spacing:.02em}
- #controls{--gutter:15px;--size:94px;--jump:68px;--run:52px}
-}
-@media(max-height:530px) and (orientation:landscape){
- :root{--foot:12px;--edge:14px}
- h1{font-size:25px}
- #dock{width:min(366px,calc(100vw - 346px - env(safe-area-inset-left) - env(safe-area-inset-right)));border-radius:15px;padding:4px}
- #dock button{font-size:11px;padding:6px 0;gap:3px;border-radius:11px}
- #dock button svg{width:18px;height:18px}
- #dock i{margin:0 2px;height:18px}
- #tip{display:none}#progress{bottom:calc(76px + env(safe-area-inset-bottom))}
- #controls{--size:clamp(92px,28vh,116px);--jump:72px;--gutter:clamp(18px,4vw,40px);bottom:calc(8vh + env(safe-area-inset-bottom))}
- #actions{gap:11px}
- #actions #run{margin-bottom:5px}
-}
-@media(max-height:530px) and (max-width:730px) and (orientation:landscape){
- #dock{width:min(70vw,340px)}
- #dock button{padding:7px 0}
- #dock button svg{display:none}
- #controls{bottom:calc(63px + env(safe-area-inset-bottom))}
- #progress{bottom:calc(65px + env(safe-area-inset-bottom))}
- #progress input{width:19vw}
-}
-
- #boot{display:flex;align-items:center;justify-content:flex-end;flex-direction:column;background:#1a2224 url(a/view0.jpg?v=9) center/contain no-repeat;gap:14px;padding:0 12px calc(6vh + env(safe-area-inset-bottom));text-shadow:0 1px 7px #111;font-size:18px}
- #boot a{font:14px sans-serif;color:#fff;border:1px solid #fff8;padding:10px 16px;border-radius:30px;text-decoration:none;background:#1118;pointer-events:auto}
- @media(min-aspect-ratio:1/1){#boot{background-size:cover;background-image:linear-gradient(transparent 63%,#0a1116cf),url(a/view0.jpg?v=9)}}
- </style></head>
+@media(min-aspect-ratio:2/1){main{--photo: min(54%,126vh)}}
+</style>
+</head>
 <body>
-<canvas id="world" tabindex="0" aria-label="记忆里的林村三维漫游。摇杆或方向键移动，滑动环视，点跳跃按钮或按空格跳跃。"></canvas>
-<div class="shade"></div>
-<div class="hud">
- <header>
-  <h1>记忆里的林村<span class="seal">吴<br>川</span></h1>
-  <p class="subtitle">林村学校 · 旧祠堂 · 群武馆</p>
- </header>
- <div class="tools">
-  <div class="visits">
-   <button id="quickBook" class="glass pill" aria-haspopup="dialog" aria-controls="reader"><i aria-hidden="true"></i>查族谱</button>
-   <button id="tour" class="glass pill" aria-pressed="false" title="自动漫游 (P)"></button>
-  </div>
-  <button id="home" class="glass round" title="正对校门" aria-label="正对校门"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8m-16-1v10h5v-6h4v6h5V10"/></svg></button>
-  <button id="hide" class="glass round" title="隐藏界面 (H)" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M2 12q10-15 20 0-10 15-20 0Z"/><circle cx="12" cy="12" r="3"/></svg></button>
-  <button class="glass round" id="info" title="操作说明" aria-label="操作说明"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.32 9a2.7 2.7 0 1 1 4.01 2.38Q12 12.06 12 13.7m0 3.33v.05" stroke-width="2"/></svg></button>
-  <button class="glass round" id="full" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></button>
- </div>
- <div id="tip"></div>
- <button id="genealogy" aria-haspopup="dialog" hidden><i aria-hidden="true"></i>林氏族谱 <span aria-hidden="true">›</span></button>
- <div id="progress" hidden><span>00:00</span><input type="range" min="0" step=".05" aria-label="漫游进度"><span>01:14</span></div>
- <nav id="dock" class="glass" aria-label="切换地点"></nav>
- <div id="controls" role="group" aria-label="自由漫游">
-  <div id="stick" aria-label="移动摇杆" role="group">
-   <svg viewBox="0 0 24 24"><path d="M10.6 2.1 12 .85l1.4 1.25ZM10.6 21.9 12 23.15l1.4-1.25ZM2.1 10.6.85 12l1.25 1.4ZM21.9 10.6 23.15 12l-1.25 1.4Z"/></svg><i></i>
-  </div>
-  <div id="actions">
-   <button id="run" title="切换奔跑（按住 Shift）" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="15.8" cy="3.75" r="1.8" fill="currentColor"/><path d="m4 11 4-4 5.5 1.1 3.6 4.1 4-.5M13.5 8.1 10 14l5.2 2.4-1.6 5M10 14l-3.5 4.4H2"/></svg>奔跑</button>
-   <button id="jump" title="跳跃（空格）"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15V3m-6.2 6.2L12 3l6.2 6.2M7 16c-2.4.5-4 1.3-4 2.3C3 20 7 21 12 21s9-1 9-2.7c0-1-1.6-1.8-4-2.3"/></svg>跳跃</button>
-  </div>
- </div>
-</div>
-<button id="clean" class="round glass" title="显示界面 (H)" aria-label="显示界面"><svg viewBox="0 0 24 24"><path d="M3 3 21 21M10 5.1Q17 4 22 12q-1.3 2-3 3.4m-3.5 2.4Q8 21 2 12q1-2 3.5-4m4 2a3 3 0 0 0 4.5 4.5"/></svg></button>
-<dialog>
- <button class="round" aria-label="关闭说明"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
- <h2>记忆里的林村</h2>
- <dl>
- <dt>走动</dt><dd class="desktop">按 W A S D 或方向键移动，按住 Shift 奔跑。也可以拖动左下角的摇杆，或点击地面前往。</dd><dd class="mobile">左手推摇杆移动，轻推慢走。右手在画面上滑动转向，也可以轻点地面前往。</dd>
- <dt class="mobile">奔跑</dt><dd class="mobile">点「奔跑」加速，再点一次恢复走路。按钮亮起时可以边跑边跳。</dd>
- <dt>跳跃</dt><dd class="desktop">按空格或点「跳跃」起跳。拖动画面转向。</dd><dd class="mobile">右手点「跳跃」起跳。左手继续推住摇杆，就能向前跳。</dd>
- <dt>上楼</dt><dd>穿过校门，在天井左侧上楼。楼梯顶向左转，穿过二楼就能走到拱廊。</dd>
- <dt>查族谱</dt><dd>点「查族谱」可按姓名、字号或房支查阅。也可到「后堂」，点供桌左侧的「林氏族谱」或书架。关闭族谱就能回到原处。</dd>
- <dt>换视角</dt><dd>底部可直达七个位置。点「群武馆」到后堂右侧，再点一次可在近景和全景之间切换。点房子图标回到校门。鸟瞰时拖动旋转，滚轮或双指缩放。</dd>
- <dt class="desktop">快捷键</dt><dd class="desktop">1 至 7 切换位置，P 播放或暂停漫游，H 隐藏界面，Esc 返回。</dd>
- </dl>
- <p>广东吴川大院林村的林村学校、旧祠堂和群武馆，依据《林村学校》视频、校友回忆和所提供的华光大帝挂图重建。门楼宽度按约 11 米估算。醒狮、狮鼓和旗帜参照林村合影与所提供的实物照片，器物细节与摆放、牌位样式和周围村貌含推测，不能作为测绘依据。</p>
-</dialog>
-<dialog id="reader" aria-label="林村林氏族谱"><iframe title="互动族谱"></iframe></dialog>
-<div id="veil"></div>
-<div id="boot" role="status"><span>正在载入「记忆里的林村」…</span><a href="views.html?v=9">浏览旧景图集</a><a href="jiapu.html?v=9">查阅林氏族谱</a></div>
-<script src="walk.js?v=9" defer></script>
-</body><!--The MIT License
-
-Copyright © 2010-2024 three.js authors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
---></html>
+<main>
+<header><h1>记忆里的林村<b>吴<br>川</b></h1><small>林村学校 · 旧祠堂 · 群武馆</small></header>
+<figure><img src="a/view0.jpg?v=10" width="888" height="1110" fetchpriority="high" alt="林村学校旧校门正面全景复原，七个拱廊下是三道拱门"></figure>
+<nav aria-label="选择参观方式">
+<a href="walk.html?v=10"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2.6 7.1v10L12 22l9.4-4.9v-10ZM2.6 7.1 12 12l9.4-4.9M12 12v10M7.2 4.6l9.5 5"/></svg>进入三维漫游</a>
+<a href="jiapu.html?v=10"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-3-2-6-2.8-10-2v15c4-.8 7 0 10 2 3-2 6-2.8 10-2V4c-4-.8-7 0-10 2Zm0 0v15M5 8l4 1M5 12l4 1m6-4 4-1m-4 5 4-1"/></svg>查阅林氏族谱</a>
+</nav>
+</main>
+</body></html>

@@ -491,6 +491,12 @@ const leave=$('#leave')
 if(window!==parent){
  leave.hidden=false
  leave.onclick=()=>parent.postMessage('lin-book-close','*')
+}else if(location.protocol.startsWith('http')){
+ leave.hidden=false
+ leave.title='返回首页'
+ leave.setAttribute('aria-label',leave.title)
+ leave.textContent='‹'
+ leave.onclick=()=>location.replace('./')
 }
 document.onkeydown=e=>{
  if(scan.open&&e.target!==select){
